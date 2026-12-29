@@ -8,7 +8,7 @@ This static website (zero build dependencies, zero cookies, zero third-party scr
 
 ## 1. Placeholders to Replace Before Publishing
 
-Search & replace these **6 tokens** across all `.html` files before going public *(and when the Google Play Store listing is live, turn the `<span class="btn btn--primary btn--soon">` in `index.html` / `fr/index.html` into an `<a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.komboxr.app">`)*.
+Search & replace these **6 tokens** across all `.html` files before going public *(and when the Google Play / App Store listings are live, swap the non-clickable `.store-badge-img` images in `index.html` / `fr/index.html` for official store links wrapped in `<a href="...">`)*.
 
 | Token | Example Replacement | Used in |
 | :--- | :--- | :--- |

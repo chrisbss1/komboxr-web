@@ -338,7 +338,7 @@ a:hover {
 }
 
 /* --------------------------------------------------------------------------
-   5. M3 Expressive Typography Scale (Type.kt)
+   4. M3 Expressive Typography Scale (Type.kt)
    -------------------------------------------------------------------------- */
 h1,
 h2,
@@ -421,28 +421,30 @@ h3 {
 }
 
 /* --------------------------------------------------------------------------
-   6. Glove-Ergonomic Expressive Buttons (54–56px, Pill -> Squircle Press Morph)
+   5. Glove-Ergonomic Expressive Buttons & Store Availability Badges
    -------------------------------------------------------------------------- */
 .btn-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem;
-  margin-top: 1.85rem;
+  gap: 0.9rem 1rem;
+  margin-top: 1.9rem;
 }
 
 .store-badges {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.7rem;
+  gap: 0.75rem;
 }
 
 .store-badge-img {
-  height: 54px;
+  height: 62px;
   width: auto;
-  border-radius: 12px;
-  box-shadow: 0 12px 26px -16px rgba(0, 0, 0, 0.85);
+  border-radius: 14px;
+  box-shadow:
+    0 14px 30px -14px rgba(0, 0, 0, 0.92),
+    0 0 0 1px rgba(255, 255, 255, 0.14);
   user-select: none;
   pointer-events: none;
 }
@@ -452,12 +454,12 @@ h3 {
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
-  min-height: 54px;
-  padding: 0.85rem 1.6rem;
+  min-height: 52px;
+  padding: 0.8rem 1.45rem;
   border-radius: var(--shape-pill);
   font-family: var(--font-body);
   font-weight: 700;
-  font-size: 0.96rem;
+  font-size: 0.95rem;
   text-decoration: none;
   border: 1px solid transparent;
   cursor: pointer;
@@ -465,6 +467,7 @@ h3 {
     transform 320ms var(--spring-fast),
     border-radius 320ms var(--spring-fast),
     background-color 180ms var(--ease-effects),
+    border-color 180ms var(--ease-effects),
     box-shadow 220ms var(--ease-effects);
 }
 
@@ -497,7 +500,7 @@ h3 {
 }
 
 .btn--outlined {
-  background: transparent;
+  background: var(--md-surface-low);
   color: var(--md-on-surface);
   border-color: var(--md-outline-variant);
 }
@@ -506,26 +509,7 @@ h3 {
   background: var(--md-surface-container);
   border-color: var(--md-outline);
   color: var(--md-on-surface);
-}
-
-.btn--soon {
-  cursor: default;
-  user-select: none;
-}
-
-.btn--soon:hover,
-.btn--soon:active {
-  transform: none;
-  border-radius: var(--shape-pill);
-}
-
-.btn--primary.btn--soon:hover {
-  background: var(--md-primary);
-}
-
-.btn--tonal.btn--soon:hover {
-  background: var(--md-secondary-container);
-  color: var(--md-on-secondary-container);
+  transform: translateY(-1px);
 }
 
 /* --------------------------------------------------------------------------
@@ -1040,14 +1024,15 @@ h3 {
 }
 
 /* --------------------------------------------------------------------------
-   9. M3 Expressive 2-Column Pricing & Tonal Comparison Table
+   8. M3 Expressive Free vs Pro Pricing & Scannable Comparison Matrix
    -------------------------------------------------------------------------- */
 .pricing-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.25rem;
-  max-width: 840px;
-  margin: 0 auto 2.25rem;
+  max-width: 960px;
+  margin: 0 auto 2rem;
+  align-items: stretch;
 }
 
 .plan-card {
@@ -1068,14 +1053,23 @@ h3 {
 }
 
 .plan-card--featured {
-  background: linear-gradient(165deg, var(--md-primary-container) 0%, var(--md-surface-low) 64%);
+  background: linear-gradient(165deg, var(--md-primary-container) 0%, var(--md-surface-low) 62%);
   border: 2px solid var(--md-primary);
   box-shadow: var(--primary-glow);
 }
 
+.plan-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+}
+
 .plan-badge {
   align-self: flex-start;
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -1083,7 +1077,6 @@ h3 {
   border-radius: var(--shape-pill);
   background: var(--md-primary);
   color: var(--md-on-primary);
-  margin-bottom: 0.9rem;
 }
 
 .plan-badge--tonal {
@@ -1091,13 +1084,53 @@ h3 {
   color: var(--md-on-secondary-container);
 }
 
+.billing-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  background: rgba(17, 17, 19, 0.72);
+  border: 1px solid var(--md-outline-variant);
+  border-radius: var(--shape-pill);
+  padding: 3px;
+}
+
+.billing-btn {
+  border: 0;
+  background: transparent;
+  color: var(--md-on-surface-variant);
+  font-family: var(--font-body);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  padding: 0.34rem 0.78rem;
+  border-radius: var(--shape-pill);
+  cursor: pointer;
+  transition:
+    background-color 180ms var(--ease-effects),
+    color 180ms var(--ease-effects),
+    transform 220ms var(--spring-fast);
+}
+
+.billing-btn:hover {
+  color: var(--md-on-surface);
+}
+
+.billing-btn:active {
+  transform: scale(0.95);
+}
+
+.billing-btn[aria-pressed="true"] {
+  background: var(--md-primary);
+  color: var(--md-on-primary);
+}
+
 .plan-price {
   font-family: var(--font-display);
-  font-size: 2.5rem;
+  font-size: 2.55rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   line-height: 1.08;
-  margin: 0.35rem 0 0.25rem;
+  margin: 0.25rem 0 0.25rem;
 }
 
 .plan-price span {
@@ -1111,7 +1144,24 @@ h3 {
   color: var(--md-tertiary);
   font-size: 0.9rem;
   font-weight: 700;
-  margin: 0 0 1.2rem;
+  margin: 0 0 0.35rem;
+}
+
+.plan-alt-rates {
+  font-size: 0.8rem;
+  color: var(--md-on-surface-variant);
+  margin: 0 0 1.15rem;
+}
+
+.plan-divider-label {
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--md-on-surface);
+  padding-top: 1rem;
+  margin: 0 0 0.85rem;
+  border-top: 1px solid var(--md-outline-variant);
 }
 
 .plan-list {
@@ -1119,15 +1169,17 @@ h3 {
   padding: 0;
   margin: 0;
   display: grid;
-  gap: 0.6rem;
+  gap: 0.7rem;
   font-size: 0.94rem;
   color: var(--md-on-surface-variant);
 }
 
 .plan-list li {
-  display: flex;
-  align-items: baseline;
-  gap: 0.55rem;
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: start;
+  gap: 0.65rem;
+  line-height: 1.5;
 }
 
 .plan-list li::before {
@@ -1137,15 +1189,21 @@ h3 {
   justify-content: center;
   width: 20px;
   height: 20px;
+  margin-top: 0.14rem;
   border-radius: 50%;
   background: var(--md-tertiary-container);
   color: var(--md-on-tertiary-container);
   font-size: 0.74rem;
   font-weight: 800;
-  flex-shrink: 0;
+}
+
+.plan-list strong {
+  color: var(--md-on-surface);
 }
 
 .table-wrap {
+  max-width: 960px;
+  margin-inline: auto;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   background: var(--md-surface-low);
@@ -1156,22 +1214,22 @@ h3 {
 .compare-table {
   width: 100%;
   border-collapse: collapse;
-  min-width: 620px;
+  min-width: 560px;
   text-align: left;
-  font-size: 0.94rem;
+  font-size: 0.92rem;
 }
 
 .compare-table th,
 .compare-table td {
-  padding: 1rem 1.25rem;
+  padding: 0.85rem 1.2rem;
   border-bottom: 1px solid var(--md-outline-variant);
-  vertical-align: top;
+  vertical-align: middle;
 }
 
 .compare-table thead th {
   background: var(--md-surface-container);
   font-family: var(--font-display);
-  font-size: 0.98rem;
+  font-size: 0.96rem;
   font-weight: 700;
   color: var(--md-on-surface);
 }
@@ -1187,7 +1245,7 @@ h3 {
 }
 
 .compare-table tbody th {
-  font-weight: 700;
+  font-weight: 600;
   color: var(--md-on-surface);
 }
 
@@ -1199,11 +1257,48 @@ h3 {
   color: var(--md-on-surface);
 }
 
+.matrix-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  color: var(--md-tertiary);
+}
+
+.matrix-check--pro {
+  color: var(--md-on-surface);
+}
+
+.matrix-check::before {
+  content: "✓";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--md-tertiary-container);
+  color: var(--md-on-tertiary-container);
+  font-size: 0.7rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.matrix-check--pro::before {
+  background: var(--md-primary-container);
+  color: var(--md-on-primary-container);
+}
+
+.matrix-dash {
+  color: var(--md-outline);
+  font-weight: 700;
+}
+
 .pricing-footnote {
-  margin-top: 1.25rem;
-  font-size: 0.87rem;
+  max-width: 960px;
+  margin: 1.25rem auto 0;
+  font-size: 0.86rem;
   color: var(--md-on-surface-variant);
-  max-width: 78ch;
 }
 
 /* --------------------------------------------------------------------------
@@ -1475,6 +1570,50 @@ h3 {
 
   .header-bar {
     border-radius: var(--shape-section);
+  }
+}
+
+@media (max-width: 680px) {
+  .site-header {
+    padding-top: 0.5rem;
+  }
+
+  .header-bar {
+    padding: 0.55rem 0.75rem;
+    gap: 0.5rem;
+  }
+
+  .nav-group {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.45rem;
+  }
+
+  .nav-links {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    max-width: calc(100% - 92px);
+  }
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-links a {
+    min-height: 34px;
+    padding: 0.3rem 0.65rem;
+    font-size: 0.83rem;
+    white-space: nowrap;
+  }
+
+  .store-badge-img {
+    height: 54px;
+  }
+
+  .plan-card {
+    padding: 1.4rem;
   }
 }
 
