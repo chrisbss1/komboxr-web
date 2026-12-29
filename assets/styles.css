@@ -59,21 +59,11 @@
   --md-tertiary-container: #0c3a38;
   --md-on-tertiary-container: #b2f5ea;
 
-  /* Warning & Error (Color.kt) */
+  /* Warning — PREP / 30s Finish Amber */
   --md-warning: #ffb020;
   --md-on-warning: #241600;
   --md-warning-container: #452e00;
   --md-on-warning-container: #ffe4a8;
-  --md-error: #ff7a45;
-  --md-error-container: #4d1d08;
-  --md-on-error-container: #ffd8c7;
-
-  /* 3D Fighter Palette (FighterAnimationView.kt) */
-  --fighter-back: #4b5568;
-  --fighter-torso: #7b879e;
-  --fighter-front: #e2e8f0;
-  --fighter-glove: #a6b4cc;
-  --fighter-grid: rgba(250, 250, 252, 0.09);
 
   /* Success — Emerald */
   --md-success: #34d399;
@@ -159,16 +149,6 @@
   --md-on-warning: #1e1200;
   --md-warning-container: #ffe8b5;
   --md-on-warning-container: #2e1d00;
-  --md-error: #c2410c;
-  --md-error-container: #ffedd5;
-  --md-on-error-container: #431407;
-
-  /* 3D Fighter Palette — Light Theme (FighterAnimationView.kt) */
-  --fighter-back: #7d8a9e;
-  --fighter-torso: #3a4659;
-  --fighter-front: #1a2230;
-  --fighter-glove: #273142;
-  --fighter-grid: rgba(17, 17, 19, 0.09);
 
   --md-success: #057a55;
   --md-success-container: #ccf7e5;
@@ -697,26 +677,23 @@ h3 {
   margin-top: 0.3rem;
 }
 
-/* Real Komboxr Android ActiveWorkoutScreen Portrait Showcase */
+/* Expressive Interactive Phone Frame */
 .phone-stage {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.85rem;
+  justify-content: center;
 }
 
 .phone-frame {
-  width: min(100%, 348px);
+  width: min(100%, 360px);
   background: var(--md-surface-container);
   border: 1px solid var(--md-outline-variant);
-  border-radius: 40px;
-  padding: 10px;
+  border-radius: 36px;
+  padding: 12px;
   box-shadow: var(--card-shadow);
 }
 
-.aw-screen {
+.phone-screen {
   --phase-accent: var(--md-primary);
-  --phase-on-accent: var(--md-on-primary);
   --phase-container: var(--md-primary-container);
   --phase-on-container: var(--md-on-primary-container);
   --phase-canvas: var(--phase-work-canvas);
@@ -724,463 +701,37 @@ h3 {
 
   background: var(--phase-canvas);
   border: 1px solid var(--md-outline-variant);
-  border-radius: 30px;
-  padding: 0.85rem;
+  border-radius: var(--shape-hero);
+  padding: 1.05rem;
   display: flex;
   flex-direction: column;
-  gap: 0.7rem;
+  gap: 0.85rem;
   transition: background-color 360ms var(--ease-effects);
 }
 
-.aw-screen[data-phase="rest"] {
+.phone-screen[data-phase="rest"] {
   --phase-accent: var(--md-tertiary);
-  --phase-on-accent: var(--md-on-tertiary);
   --phase-container: var(--md-tertiary-container);
   --phase-on-container: var(--md-on-tertiary-container);
   --phase-canvas: var(--phase-rest-canvas);
   --phase-track: var(--phase-rest-track);
 }
 
-.aw-screen[data-phase="warning"],
-.aw-screen[data-paused="true"] {
+.phone-screen[data-phase="finish"] {
   --phase-accent: var(--md-warning);
-  --phase-on-accent: var(--md-on-warning);
   --phase-container: var(--md-warning-container);
   --phase-on-container: var(--md-on-warning-container);
   --phase-canvas: var(--phase-warn-canvas);
   --phase-track: var(--phase-warn-track);
 }
 
-/* 1. WorkoutTopBar: Left Phase Pill + Right Round Counter Pill */
-.aw-topbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-}
-
-.aw-phase-pill {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.34rem 0.78rem;
-  border-radius: var(--shape-pill);
-  background: var(--phase-container);
-  color: var(--phase-on-container);
-  font-size: 0.66rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  transition: background-color 240ms var(--ease-effects), color 240ms var(--ease-effects);
-}
-
-.aw-round-pill {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.32rem 0.75rem;
-  border-radius: var(--shape-pill);
-  background: var(--md-surface-high);
-  color: var(--md-on-surface);
-  font-family: var(--font-display);
-  font-size: 0.76rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-
-/* 2. WorkoutTimerRingSection: Compact when Avatar ON, Giant when Avatar OFF */
-.wavy-ring-wrap {
-  position: relative;
-  width: 118px;
-  height: 118px;
-  margin: 0.05rem auto;
+/* Connected M3 Expressive Phase Segmented Bar inside Phone */
+.phase-segments {
   display: grid;
-  place-items: center;
-  transition: width 320ms var(--spring-default), height 320ms var(--spring-default);
-}
-
-.aw-screen[data-avatar="false"] .wavy-ring-wrap {
-  width: 168px;
-  height: 168px;
-  margin-block: 0.5rem;
-}
-
-.wavy-ring-svg {
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-}
-
-.wavy-track {
-  fill: none;
-  stroke: var(--phase-track);
-  stroke-width: 11;
-  transition: stroke 300ms var(--ease-effects);
-}
-
-.wavy-arc {
-  fill: none;
-  stroke: var(--phase-accent);
-  stroke-width: 11;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  transition: stroke 300ms var(--ease-effects);
-}
-
-.wavy-arc--smooth,
-.wavy-arc--warning {
-  display: none;
-}
-
-.aw-screen[data-phase="rest"] .wavy-arc--work,
-.aw-screen[data-paused="true"] .wavy-arc--work {
-  display: none;
-}
-
-.aw-screen[data-phase="rest"] .wavy-arc--smooth,
-.aw-screen[data-paused="true"] .wavy-arc--smooth {
-  display: block;
-}
-
-.aw-screen[data-phase="warning"]:not([data-paused="true"]) .wavy-arc--work {
-  display: none;
-}
-
-.aw-screen[data-phase="warning"]:not([data-paused="true"]) .wavy-arc--warning {
-  display: block;
-}
-
-.aw-screen[data-phase="warning"]:not([data-paused="true"]) .wavy-ring-wrap {
-  animation: urgentPulse 900ms ease-in-out infinite alternate;
-}
-
-@keyframes urgentPulse {
-  from {
-    transform: scale(1);
-  }
-  to {
-    transform: scale(1.035);
-  }
-}
-
-.wavy-center {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  pointer-events: none;
-}
-
-.aw-ten-badge {
-  display: none;
-  padding: 0.1rem 0.45rem;
-  border-radius: var(--shape-pill);
-  background: var(--phase-container);
-  color: var(--phase-on-container);
-  font-size: 0.62rem;
-  font-weight: 800;
-  margin-bottom: 0.12rem;
-}
-
-.aw-screen[data-phase="warning"]:not([data-paused="true"]) .aw-ten-badge {
-  display: inline-block;
-}
-
-.wavy-digits {
-  font-family: var(--font-display);
-  font-size: 1.85rem;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: -0.04em;
-  font-variant-numeric: tabular-nums;
-  font-feature-settings: "tnum";
-  color: var(--md-on-surface);
-  transition: font-size 300ms var(--spring-default);
-}
-
-.aw-screen[data-avatar="false"] .wavy-digits {
-  font-size: 2.5rem;
-}
-
-/* 3. ExpressiveElevatedHeroCard (giant_combo_card) */
-.aw-hero-card {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
   background: var(--md-surface-low);
-  border: 1px solid var(--md-outline-variant);
-  border-radius: var(--shape-hero);
-  padding: 0.72rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.6rem;
-}
-
-/* ComboAnimationPlayer inside Hero Card */
-.aw-avatar-player {
-  position: relative;
-  width: 100%;
-  height: 146px;
-  border-radius: 18px;
-  overflow: hidden;
-  background: linear-gradient(180deg, var(--md-surface-lowest) 0%, var(--md-surface-low) 100%);
-  border: 1px solid var(--md-outline-variant);
-}
-
-.aw-screen[data-avatar="false"] .aw-avatar-player {
-  display: none;
-}
-
-.aw-fighter-svg {
-  width: 100%;
-  height: 100%;
-}
-
-.aw-avatar-top-left {
-  position: absolute;
-  top: 7px;
-  left: 7px;
-  display: flex;
-  gap: 4px;
-}
-
-.aw-avatar-top-right {
-  position: absolute;
-  top: 7px;
-  right: 7px;
-  display: flex;
-  gap: 4px;
-}
-
-.aw-mini-pill {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 22px;
-  padding: 0.14rem 0.48rem;
-  border: 0;
-  border-radius: 8px;
-  background: var(--md-surface-high);
-  color: var(--md-on-surface);
-  font-family: var(--font-body);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  opacity: 0.92;
-}
-
-button.aw-mini-pill {
-  cursor: pointer;
-  transition: background-color 160ms var(--ease-effects), transform 200ms var(--spring-fast);
-}
-
-button.aw-mini-pill:active {
-  transform: scale(0.92);
-}
-
-.aw-mini-pill--active {
-  background: var(--md-primary-container);
-  color: var(--md-on-primary-container);
-}
-
-.aw-mini-pill svg {
-  width: 12px;
-  height: 12px;
-}
-
-.aw-step-caption {
-  position: absolute;
-  left: 50%;
-  bottom: 6px;
-  transform: translateX(-50%);
-  max-width: calc(100% - 14px);
-  padding: 0.16rem 0.6rem;
-  border-radius: 10px;
-  background: var(--md-surface-high);
-  color: var(--md-on-surface);
-  font-size: 0.64rem;
-  font-weight: 700;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  opacity: 0.92;
-}
-
-.aw-upnext-row {
-  display: none;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4rem;
-}
-
-.aw-screen[data-phase="rest"] .aw-upnext-row {
-  display: flex;
-}
-
-.aw-upnext-badge {
-  font-size: 0.66rem;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  color: var(--md-primary);
-  text-transform: uppercase;
-}
-
-/* Permanent Written Combo Text (giant_combo_text) */
-.aw-combo-text {
-  margin: 0;
-  padding-inline: 0.25rem;
-  font-family: var(--font-display);
-  font-size: 1.06rem;
-  font-weight: 700;
-  line-height: 1.24;
-  letter-spacing: -0.02em;
-  text-align: center;
-  color: var(--md-on-surface);
-}
-
-/* ComboCardActionRow: Refresh + Eye Toggle */
-.aw-action-row {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-}
-
-.aw-icon-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 38px;
-  height: 38px;
-  border: 0;
-  border-radius: 50%;
-  background: var(--md-surface-high);
-  color: var(--md-on-surface);
-  cursor: pointer;
-  transition:
-    transform 240ms var(--spring-fast),
-    border-radius 240ms var(--spring-fast),
-    background-color 180ms var(--ease-effects),
-    color 180ms var(--ease-effects);
-}
-
-.aw-icon-btn:active {
-  border-radius: 12px;
-  transform: scale(0.92);
-}
-
-.aw-icon-btn--active {
-  background: var(--md-primary-container);
-  color: var(--md-on-primary-container);
-}
-
-.aw-icon-btn svg {
-  width: 18px;
-  height: 18px;
-}
-
-/* 4. WorkoutBottomControls: Signal Shortcut Pill + 56px Pause & Hold-to-Stop */
-.aw-bottom {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.aw-signal-pill {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.45rem;
-  width: 100%;
-  min-height: 38px;
-  padding: 0.4rem 0.9rem;
-  border-radius: var(--shape-pill);
-  background: var(--md-surface-high);
-  color: var(--md-on-surface);
-  font-size: 0.74rem;
-  font-weight: 700;
-}
-
-.aw-signal-pill svg {
-  width: 16px;
-  height: 16px;
-  color: var(--md-primary);
-  flex-shrink: 0;
-}
-
-.aw-glove-row {
-  display: flex;
-  align-items: center;
-  gap: 0.65rem;
-}
-
-.aw-pause-btn {
-  flex: 1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4rem;
-  height: 50px;
-  border: 0;
-  border-radius: var(--shape-pill);
-  background: var(--phase-accent);
-  color: var(--phase-on-accent);
-  font-family: var(--font-body);
-  font-size: 0.88rem;
-  font-weight: 800;
-  cursor: pointer;
-  transition:
-    background-color 240ms var(--ease-effects),
-    color 240ms var(--ease-effects),
-    border-radius 280ms var(--spring-fast),
-    transform 240ms var(--spring-fast);
-}
-
-.aw-pause-btn:active {
-  border-radius: 16px;
-  transform: scale(0.96);
-}
-
-.aw-pause-btn svg {
-  width: 20px;
-  height: 20px;
-}
-
-.aw-stop-btn {
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  border: 3px solid var(--md-outline-variant);
-  background: var(--md-surface-high);
-  color: var(--md-on-surface-variant);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1px;
-  font-size: 0.52rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  flex-shrink: 0;
-}
-
-.aw-stop-square {
-  width: 11px;
-  height: 11px;
-  border-radius: 3px;
-  background: var(--md-error);
-}
-
-/* External Web Showcase Phase Switcher (sits OUTSIDE the Android phone frame) */
-.phone-switcher {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
   padding: 4px;
-  background: var(--md-surface-low);
-  border: 1px solid var(--md-outline-variant);
   border-radius: var(--shape-pill);
 }
 
@@ -1191,8 +742,9 @@ button.aw-mini-pill:active {
   font-family: var(--font-body);
   font-size: 0.72rem;
   font-weight: 800;
-  letter-spacing: 0.04em;
-  padding: 0.36rem 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.45rem 0.5rem;
   border-radius: var(--shape-md);
   cursor: pointer;
   transition:
@@ -1208,9 +760,203 @@ button.aw-mini-pill:active {
 }
 
 .phase-btn[aria-pressed="true"] {
-  background: var(--md-primary-container);
-  color: var(--md-on-primary-container);
+  background: var(--phase-container);
+  color: var(--phase-on-container);
   border-radius: var(--shape-pill);
+}
+
+/* Signature Komboxr ExpressiveCircularWavyTimerRing */
+.wavy-ring-wrap {
+  position: relative;
+  width: 184px;
+  height: 184px;
+  margin: 0.1rem auto;
+  display: grid;
+  place-items: center;
+}
+
+.wavy-ring-svg {
+  width: 184px;
+  height: 184px;
+  overflow: visible;
+}
+
+.wavy-track {
+  fill: none;
+  stroke: var(--phase-track);
+  stroke-width: 11;
+  transition: stroke 320ms var(--ease-effects);
+}
+
+.wavy-arc {
+  fill: none;
+  stroke: var(--phase-accent);
+  stroke-width: 11;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: stroke 320ms var(--ease-effects), opacity 220ms var(--ease-effects);
+}
+
+.wavy-arc--rest,
+.wavy-arc--finish {
+  display: none;
+}
+
+.phone-screen[data-phase="rest"] .wavy-arc--work {
+  display: none;
+}
+
+.phone-screen[data-phase="rest"] .wavy-arc--rest {
+  display: block;
+}
+
+.phone-screen[data-phase="finish"] .wavy-arc--work {
+  display: none;
+}
+
+.phone-screen[data-phase="finish"] .wavy-arc--finish {
+  display: block;
+}
+
+.phone-screen[data-phase="finish"] .wavy-ring-wrap {
+  animation: urgentPulse 900ms ease-in-out infinite alternate;
+}
+
+@keyframes urgentPulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.032);
+  }
+}
+
+.wavy-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+}
+
+.wavy-phase-tag {
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--phase-accent);
+  margin-bottom: 0.1rem;
+}
+
+.wavy-digits {
+  font-family: var(--font-display);
+  font-size: 2.35rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+  color: var(--md-on-surface);
+}
+
+.wavy-round {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--md-on-surface-variant);
+  margin-top: 0.25rem;
+}
+
+/* Expressive Combo Hero Card inside Phone */
+.phone-combo {
+  background: var(--md-surface-low);
+  border-radius: var(--shape-section);
+  padding: 0.9rem 0.95rem;
+}
+
+.phone-combo-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.phone-combo-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--phase-accent);
+  font-weight: 800;
+}
+
+.phone-stance-pill {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.16rem 0.55rem;
+  border-radius: var(--shape-pill);
+  background: var(--md-surface-high);
+  color: var(--md-on-surface-variant);
+}
+
+.combo-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.combo-steps li {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--shape-md);
+  background: var(--md-surface-container);
+  color: var(--md-on-surface);
+}
+
+.combo-steps li.is-focus {
+  background: var(--phase-container);
+  color: var(--phase-on-container);
+  border-radius: var(--shape-pill);
+}
+
+.phone-dock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background: var(--md-surface-low);
+  border-radius: var(--shape-pill);
+  padding: 0.45rem 0.75rem 0.45rem 0.5rem;
+}
+
+.phone-dock-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--md-on-surface);
+}
+
+.phone-dock-brand img {
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+}
+
+.phone-dock-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--shape-pill);
+  background: var(--md-tertiary-container);
+  color: var(--md-on-tertiary-container);
 }
 
 /* --------------------------------------------------------------------------
