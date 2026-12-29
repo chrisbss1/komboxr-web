@@ -8,13 +8,12 @@ This static website (zero build dependencies, zero cookies, zero third-party scr
 
 ## 1. Placeholders to Replace Before Publishing
 
-Search & replace these **7 tokens** across all `.html` files before going public:
+Search & replace these **6 tokens** across all `.html` files before going public *(and when the Google Play Store listing is live, turn the `<span class="btn btn--primary btn--soon">` in `index.html` / `fr/index.html` into an `<a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=com.komboxr.app">`)*.
 
 | Token | Example Replacement | Used in |
 | :--- | :--- | :--- |
 | `{{PUBLISHER_NAME}}` | `Your Name` or `Komboxr Studio` | All 8 HTML pages |
 | `{{SUPPORT_EMAIL}}` | `support@komboxr.app` | `privacy.html`, `terms.html`, `support.html` (EN + FR) |
-| `{{PLAY_STORE_URL}}` | `https://play.google.com/store/apps/details?id=com.komboxr.app` | `index.html`, `fr/index.html` |
 | `{{GOVERNING_COUNTRY_EN}}` | `France` | `terms.html` |
 | `{{GOVERNING_COUNTRY_FR}}` | `français` | `fr/terms.html` |
 | `{{LAST_UPDATED_EN}}` | `May 2026` | `privacy.html`, `terms.html` |
@@ -26,7 +25,6 @@ Search & replace these **7 tokens** across all `.html` files before going public
 $replacements = @{
   "{{PUBLISHER_NAME}}"       = "Votre Nom ou Raison Sociale"
   "{{SUPPORT_EMAIL}}"        = "support@komboxr.app"
-  "{{PLAY_STORE_URL}}"       = "https://play.google.com/store/apps/details?id=com.komboxr.app"
   "{{GOVERNING_COUNTRY_EN}}" = "France"
   "{{GOVERNING_COUNTRY_FR}}" = "français"
   "{{LAST_UPDATED_EN}}"      = "May 2026"

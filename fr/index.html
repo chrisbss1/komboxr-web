@@ -87,8 +87,8 @@
           </p>
 
           <div class="btn-row">
-            <a class="btn btn--primary" href="{{PLAY_STORE_URL}}" rel="noopener">T&eacute;l&eacute;charger sur Google Play</a>
-            <span class="btn btn--tonal" aria-label="Version iOS bient&ocirc;t disponible">Bient&ocirc;t sur iOS</span>
+            <span class="btn btn--primary btn--soon" aria-label="Bient&ocirc;t sur Google Play">Bient&ocirc;t sur Google Play</span>
+            <span class="btn btn--tonal btn--soon" aria-label="Bient&ocirc;t sur iOS">Bient&ocirc;t sur iOS</span>
             <a class="btn btn--outlined" href="#pricing">Comparer Gratuit vs Pro</a>
           </div>
 
@@ -114,53 +114,115 @@
 
         <div class="phone-stage">
           <!-- SCREENSHOT DROP-IN SLOT :
-               Pour remplacer cet aper&ccedil;u interactif M3 Expressive par une vraie capture, remplacez .phone-frame par :
-               <img src="../assets/screenshots/workout.png" alt="S&eacute;ance active Komboxr avec coach visuel 3D" width="340" height="736" style="border-radius: 28px; border: 1px solid var(--md-outline-variant);">
+               Pour remplacer cet aper&ccedil;u interactif de l&rsquo;&eacute;cran ActiveWorkoutScreen par une vraie capture, remplacez .phone-frame par :
+               <img src="../assets/screenshots/workout.png" alt="S&eacute;ance active Komboxr avec coach visuel 3D" width="348" height="754" style="border-radius: 30px; border: 1px solid var(--md-outline-variant);">
           -->
-          <div class="phone-frame" aria-label="Aper&ccedil;u interactif Material 3 Expressive d&rsquo;un round actif dans Komboxr">
-            <div class="phone-screen" data-phone-screen data-phase="work">
-              <div class="phase-segments" role="group" aria-label="Pr&eacute;visualiser une phase de s&eacute;ance">
-                <button class="phase-btn" type="button" data-phase-btn="work" aria-pressed="true">Round</button>
-                <button class="phase-btn" type="button" data-phase-btn="rest" aria-pressed="false">Repos</button>
-                <button class="phase-btn" type="button" data-phase-btn="finish" aria-pressed="false">30s</button>
+          <div class="phone-frame" aria-label="Aper&ccedil;u interactif de l&rsquo;&eacute;cran ActiveWorkoutScreen Komboxr Android">
+            <div class="aw-screen" data-aw-screen data-phase="work" data-paused="false" data-avatar="true">
+              <!-- 1. WorkoutTopBar -->
+              <div class="aw-topbar">
+                <span class="aw-phase-pill" data-aw-phase-pill>ROUND EN COURS</span>
+                <span class="aw-round-pill">ROUND 2 / 5</span>
               </div>
 
+              <!-- 2. WorkoutTimerRingSection (ExpressiveCircularWavyTimerRing) -->
               <div class="wavy-ring-wrap">
                 <svg class="wavy-ring-svg" viewBox="0 0 180 180" aria-hidden="true">
                   <circle class="wavy-track" cx="90" cy="90" r="74"/>
                   <path class="wavy-arc wavy-arc--work" d="M90.00,16.00 L92.39,16.06 L94.77,16.25 L97.15,16.52 L99.51,16.84 L101.87,17.19 L104.23,17.53 L106.60,17.88 L108.97,18.25 L111.34,18.71 L113.68,19.29 L115.97,20.05 L118.18,21.01 L120.30,22.17 L122.33,23.48 L124.29,24.89 L126.21,26.32 L128.14,27.70 L130.12,28.99 L132.18,30.16 L134.31,31.25 L136.50,32.32 L138.69,33.45 L140.79,34.73 L142.73,36.22 L144.44,37.95 L145.88,39.93 L147.07,42.09 L148.06,44.37 L148.97,46.67 L149.89,48.91 L150.94,51.02 L152.21,52.98 L153.70,54.83 L155.39,56.61 L157.17,58.39 L158.88,60.27 L160.38,62.28 L161.53,64.47 L162.24,66.82 L162.49,69.29 L162.37,71.83 L162.01,74.38 L161.59,76.87 L161.31,79.29 L161.31,81.64 L161.68,83.94 L162.40,86.23 L163.36,88.55 L164.40,90.93 L165.30,93.38 L165.86,95.87 L165.93,98.35 L165.44,100.77 L164.43,103.09 L163.03,105.29 L161.42,107.38 L159.84,109.41 L158.48,111.44 L157.49,113.55 L156.91,115.80 L156.68,118.22 L156.66,120.79 L156.66,123.44 L156.46,126.07 L155.88,128.56 L154.81,130.81 L153.24,132.73 L151.22,134.31 L148.92,135.62 L146.52,136.76 L144.20,137.87 L142.12,139.12 L140.36,140.63 L138.90,142.45 L137.69,144.58 L136.58,146.92 L135.41,149.31 L134.06,151.56 L132.41,153.50 L130.43,154.98 L128.14,155.96 L125.62,156.48 L122.99,156.66 L120.36,156.68 L117.83,156.75 L115.44,157.06 L113.22,157.73 L111.13,158.78 L109.09,160.16 L107.05,161.71 L104.93,163.24 L102.70,164.53 L100.35,165.42 L97.92,165.80 L95.44,165.66 L92.97,165.08 L90.53,164.21 L88.16,163.25 L85.84,162.39 L83.54,161.78 L81.23,161.49 L78.87,161.51 L76.44,161.76 L73.95,162.09 L71.43,162.33 L68.92,162.32 L66.48,161.94 L64.17,161.14 L62.01,159.97 L59.99,158.50 L58.10,156.86 L56.27,155.19 L54.43,153.61 L52.53,152.20 L50.53,150.98 L48.41,149.91 L46.21,148.92 L43.98,147.91 L41.80,146.79 L39.74,145.49 L37.85,143.96 L36.16,142.22 L34.68,140.29 L33.36,138.24 L32.14,136.14 L30.97,134.03 L29.77,131.97 L28.52,129.95 L27.21,127.98 L25.86,126.01 L24.53,124.03 L23.26,121.99 L22.10,119.89 L21.08,117.72 L20.22,115.48 L19.49,113.19 L18.87,110.87 L18.31,108.54 L17.80,106.21 L17.31,103.87"/>
-                  <circle class="wavy-arc wavy-arc--rest" cx="90" cy="90" r="74" stroke-dasharray="210 465" transform="rotate(-90 90 90)"/>
-                  <path class="wavy-arc wavy-arc--finish" d="M90.00,16.00 L92.56,16.08 L95.10,16.29 L97.64,16.61 L100.16,16.97 L102.68,17.33 L105.21,17.68 L107.76,18.04 L110.30,18.45 L112.83,18.99 L115.30,19.72 L117.69,20.70 L119.97,21.92 L122.13,23.35 L124.21,24.90 L126.24,26.47 L128.28,27.97 L130.41,29.32 L132.64,30.53 L134.99,31.63 L137.39,32.72 L139.75,33.92 L141.97,35.35 L143.93,37.08 L145.56,39.12 L146.86,41.44 L147.88,43.93 L148.76,46.46 L149.65,48.91 L150.73,51.19 L152.09,53.28 L153.78,55.20 L155.72,57.03 L157.75,58.89 L159.67,60.89 L161.23,63.08 L162.28,65.51 L162.73,68.13 L162.62,70.87 L162.12,73.64 L161.48,76.36 L160.99,78.99 L160.86,81.50 L161.25,83.94 L162.14,86.37 L163.38,88.85 L164.72,91.41 L165.84,94.05 L166.45,96.74 L166.35,99.40 L165.48,101.95 L163.96,104.35 L162.04,106.58 L160.04,108.69 L158.28,110.77 L157.02,112.95 L156.37,115.32 L156.27,117.94 L156.52,120.80 L156.83,123.79 L156.84,126.75 L156.30,129.49 L155.04,131.85 L153.06,133.73 L150.52,135.14 L147.67,136.20 L144.82,137.12 L142.26,138.16 L140.17,139.55 L138.60,141.43 L137.45,143.82 L136.53,146.60 L135.58,149.53 L134.36,152.28 L132.69,154.55 L130.51,156.11 L127.88,156.90 L124.93,156.99 L121.87,156.64 L118.88,156.18 L116.12,155.98 L113.64,156.32 L111.42,157.37 L109.36,159.06 L107.33,161.20 L105.21,163.44 L102.91,165.38 L100.42,166.68 L97.78,167.12 L95.06,166.66 L92.37,165.47 L89.77,163.85 L87.28,162.19 L84.87,160.86 L82.48,160.14 L80.02,160.13 L77.42,160.74 L74.68,161.72 L71.81,162.72 L68.93,163.38 L66.16,163.39 L63.60,162.60 L61.36,161.04 L59.42,158.88 L57.72,156.41 L56.13,153.97 L54.47,151.85 L52.57,150.22 L50.36,149.13 L47.80,148.47 L44.99,148.03 L42.10,147.53 L39.35,146.73 L36.95,145.44 L35.03,143.61 L33.64,141.28 L32.71,138.62 L32.08,135.81 L31.50,133.07 L30.76,130.53 L29.66,128.29 L28.15,126.32 L26.26,124.52 L24.14,122.78 L22.02,120.95 L20.14,118.94 L18.70,116.69 L17.81,114.21 L17.47,111.57 L17.57,108.84 L17.90,106.12 L18.26,103.45 L18.43,100.87 L18.30,98.37 L17.84,95.91 L17.12,93.44 L16.29,90.93 L15.54,88.36 L15.05,85.76 L14.93,83.14 L15.24,80.56 L15.93,78.03 L16.91,75.58 L18.02,73.20 L19.13,70.85 L20.13,68.51 L20.99,66.13 L21.71,63.70 L22.37,61.24 L23.06,58.76 L23.87,56.31 L24.87,53.93 L26.08,51.65 L27.49,49.50 L29.05,47.45 L30.71,45.48 L32.41,43.56 L34.12,41.66 L35.83,39.77 L37.56,37.89 L39.34,36.06"/>
+                  <circle class="wavy-arc wavy-arc--smooth" cx="90" cy="90" r="74" stroke-dasharray="280 465" transform="rotate(-90 90 90)"/>
+                  <path class="wavy-arc wavy-arc--warning" d="M90.00,16.00 L92.56,16.08 L95.10,16.29 L97.64,16.61 L100.16,16.97 L102.68,17.33 L105.21,17.68 L107.76,18.04 L110.30,18.45 L112.83,18.99 L115.30,19.72 L117.69,20.70 L119.97,21.92 L122.13,23.35 L124.21,24.90 L126.24,26.47 L128.28,27.97 L130.41,29.32 L132.64,30.53 L134.99,31.63 L137.39,32.72 L139.75,33.92 L141.97,35.35 L143.93,37.08 L145.56,39.12 L146.86,41.44 L147.88,43.93 L148.76,46.46 L149.65,48.91 L150.73,51.19 L152.09,53.28 L153.78,55.20 L155.72,57.03 L157.75,58.89 L159.67,60.89 L161.23,63.08 L162.28,65.51 L162.73,68.13 L162.62,70.87 L162.12,73.64 L161.48,76.36 L160.99,78.99 L160.86,81.50 L161.25,83.94 L162.14,86.37 L163.38,88.85 L164.72,91.41 L165.84,94.05 L166.45,96.74 L166.35,99.40 L165.48,101.95 L163.96,104.35 L162.04,106.58 L160.04,108.69 L158.28,110.77 L157.02,112.95 L156.37,115.32 L156.27,117.94 L156.52,120.80 L156.83,123.79 L156.84,126.75 L156.30,129.49 L155.04,131.85 L153.06,133.73 L150.52,135.14 L147.67,136.20 L144.82,137.12 L142.26,138.16 L140.17,139.55 L138.60,141.43 L137.45,143.82 L136.53,146.60 L135.58,149.53 L134.36,152.28 L132.69,154.55 L130.51,156.11 L127.88,156.90 L124.93,156.99 L121.87,156.64 L118.88,156.18 L116.12,155.98 L113.64,156.32 L111.42,157.37 L109.36,159.06 L107.33,161.20 L105.21,163.44 L102.91,165.38 L100.42,166.68 L97.78,167.12 L95.06,166.66 L92.37,165.47 L89.77,163.85 L87.28,162.19 L84.87,160.86 L82.48,160.14 L80.02,160.13 L77.42,160.74 L74.68,161.72 L71.81,162.72 L68.93,163.38 L66.16,163.39 L63.60,162.60 L61.36,161.04 L59.42,158.88 L57.72,156.41 L56.13,153.97 L54.47,151.85 L52.57,150.22 L50.36,149.13 L47.80,148.47 L44.99,148.03 L42.10,147.53 L39.35,146.73 L36.95,145.44 L35.03,143.61 L33.64,141.28 L32.71,138.62 L32.08,135.81 L31.50,133.07 L30.76,130.53 L29.66,128.29 L28.15,126.32 L26.26,124.52 L24.14,122.78 L22.02,120.95 L20.14,118.94 L18.70,116.69 L17.81,114.21 L17.47,111.57 L17.57,108.84 L17.90,106.12 L18.26,103.45 L18.43,100.87 L18.30,98.37 L17.84,95.91 L17.12,93.44 L16.29,90.93 L15.54,88.36 L15.05,85.76 L14.93,83.14 L15.24,80.56 L15.93,78.03 L16.91,75.58 L18.02,73.20 L19.13,70.85 L20.13,68.51 L20.99,66.13 L21.71,63.70 L22.37,61.24 L23.06,58.76 L23.87,56.31 L24.87,53.93 L26.08,51.65 L27.49,49.50 L29.05,47.45 L30.71,45.48 L32.41,43.56 L34.12,41.66 L35.83,39.77 L37.56,37.89 L39.34,36.06"/>
                 </svg>
                 <div class="wavy-center">
-                  <span class="wavy-phase-tag" data-phase-tag>ROUND ACTIF</span>
-                  <strong class="wavy-digits" data-phase-time>02:14</strong>
-                  <span class="wavy-round">ROUND 2 / 5</span>
+                  <span class="aw-ten-badge">10s</span>
+                  <strong class="wavy-digits" data-aw-time>02:14</strong>
                 </div>
               </div>
 
-              <div class="phone-combo">
-                <div class="phone-combo-head">
-                  <span class="phone-combo-label" data-combo-label>Focus : Prise d&rsquo;angle + Travail au corps</span>
-                  <span class="phone-stance-pill">Orthodoxe</span>
+              <!-- 3. ExpressiveElevatedHeroCard (ComboAnimationPlayer + Combo &eacute;crit + Actions) -->
+              <div class="aw-hero-card">
+                <div class="aw-avatar-player">
+                  <svg class="aw-fighter-svg" viewBox="0 0 300 156" role="img" aria-label="Boxeur 3D proc&eacute;dural ex&eacute;cutant un crochet avant au corps">
+                    <g stroke="var(--fighter-grid)" stroke-width="1">
+                      <line x1="28" y1="122" x2="272" y2="122"/>
+                      <line x1="12" y1="138" x2="288" y2="138"/>
+                      <line x1="78" y1="112" x2="36" y2="152"/>
+                      <line x1="150" y1="110" x2="150" y2="154"/>
+                      <line x1="222" y1="112" x2="264" y2="152"/>
+                    </g>
+                    <ellipse cx="150" cy="128" rx="92" ry="18" fill="none" stroke="var(--phase-accent)" stroke-opacity="0.48" stroke-width="2"/>
+                    <path d="M138,87 L122,108 L112,127" fill="none" stroke="var(--fighter-back)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M136,52 L127,68 L145,56" fill="none" stroke="var(--fighter-back)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="147" cy="54" r="7.5" fill="var(--fighter-glove)"/>
+                    <polygon points="134,47 166,49 161,88 138,87" fill="var(--fighter-torso)"/>
+                    <path d="M160,88 L175,109 L172,130" fill="none" stroke="var(--fighter-front)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="153" cy="34" r="11" fill="var(--fighter-front)"/>
+                    <line x1="154" y1="34" x2="164" y2="33" stroke="var(--md-surface-lowest)" stroke-width="3.2" stroke-linecap="round"/>
+                    <path d="M164,51 L182,66 L205,57" fill="none" stroke="var(--md-primary)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M174,80 Q199,79 208,58" fill="none" stroke="var(--md-primary)" stroke-opacity="0.72" stroke-width="4.5" stroke-linecap="round"/>
+                    <circle cx="207" cy="56" r="8.5" fill="var(--md-primary)"/>
+                    <circle cx="215" cy="54" r="13" fill="var(--md-primary)" fill-opacity="0.2"/>
+                    <circle cx="215" cy="54" r="16" fill="none" stroke="var(--md-primary)" stroke-opacity="0.85" stroke-width="2.5"/>
+                  </svg>
+
+                  <div class="aw-avatar-top-left">
+                    <span class="aw-mini-pill">ORTHODOX</span>
+                  </div>
+
+                  <div class="aw-avatar-top-right">
+                    <button class="aw-mini-pill" type="button" data-aw-speed aria-label="Changer la vitesse d&rsquo;animation">0.5&times;</button>
+                    <span class="aw-mini-pill" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                    </span>
+                    <span class="aw-mini-pill" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>
+                    </span>
+                  </div>
+
+                  <span class="aw-step-caption" data-aw-caption>3/4 &middot; Crochet gauche (corps)</span>
                 </div>
-                <ol class="combo-steps" data-combo-steps>
-                  <li>Jab</li>
-                  <li class="is-focus">Esquive ext.</li>
-                  <li class="is-focus">Crochet avant (corps)</li>
-                  <li class="is-focus">Pas &amp; Pivot</li>
-                  <li>Low Kick arri&egrave;re</li>
-                </ol>
+
+                <div class="aw-upnext-row">
+                  <span class="aw-upnext-badge">&Agrave; SUIVRE &bull; ROUND 3</span>
+                </div>
+
+                <p class="aw-combo-text" data-aw-combo>Jab - Esquive ext. - Crochet gauche (corps) - Low Kick droit</p>
+
+                <div class="aw-action-row">
+                  <button class="aw-icon-btn" type="button" data-aw-refresh aria-label="G&eacute;n&eacute;rer une autre combinaison" title="Nouvelle combinaison">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+                  </button>
+                  <button class="aw-icon-btn aw-icon-btn--active" type="button" data-aw-avatar-toggle aria-pressed="true" aria-label="Afficher ou masquer le coach 3D" title="Masquer / Afficher l&rsquo;avatar 3D">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+                  </button>
+                </div>
               </div>
 
-              <div class="phone-dock">
-                <span class="phone-dock-brand">
-                  <img src="../assets/icon-192.png" alt="Ic&ocirc;ne Komboxr" width="28" height="28">
-                  Coach Visuel 3D
-                </span>
-                <span class="phone-dock-tag">Sifflet progressif</span>
+              <!-- 4. WorkoutBottomControls -->
+              <div class="aw-bottom">
+                <div class="aw-signal-pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                  <span>Signal de Combo &middot; Progressif</span>
+                </div>
+
+                <div class="aw-glove-row">
+                  <button class="aw-pause-btn" type="button" data-aw-pause aria-pressed="false">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4.2" height="16" rx="1.4"/><rect x="13.8" y="4" width="4.2" height="16" rx="1.4"/></svg>
+                    <span data-aw-pause-label>Pause</span>
+                  </button>
+                  <div class="aw-stop-btn" aria-label="Maintenir pour arr&ecirc;ter">
+                    <span class="aw-stop-square" aria-hidden="true"></span>
+                    <span>STOP</span>
+                  </div>
+                </div>
               </div>
             </div>
+          </div>
+
+          <div class="phone-switcher" role="group" aria-label="Pr&eacute;visualiser une phase de s&eacute;ance">
+            <button class="phase-btn" type="button" data-phase-btn="work" aria-pressed="true">Round en cours</button>
+            <button class="phase-btn" type="button" data-phase-btn="rest" aria-pressed="false">Repos</button>
+            <button class="phase-btn" type="button" data-phase-btn="warning" aria-pressed="false">10s</button>
           </div>
         </div>
       </div>
