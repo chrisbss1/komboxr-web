@@ -2,7 +2,7 @@
    Komboxr Material Design 3 Expressive Web Design System
    1:1 mirror of Komboxr Android Color.kt, Shape.kt, Type.kt & Theme.kt:
    - Self-hosted variable Space Grotesk + Plus Jakarta Sans (0 external CDNs)
-   - Dual tonal palette: Obsidian Dark (default) + Cool-Alabaster Daylight Light
+   - Matte Obsidian Dark palette (always-on dark gym ergonomics)
    - Semantic phase triad: WORK (Crimson), REST (Teal), WARNING/30s (Amber)
    - M3 Expressive shape-morphing corners & spatial spring physics
    ========================================================================== */
@@ -24,10 +24,9 @@
 }
 
 /* --------------------------------------------------------------------------
-   1. M3 Expressive Design Tokens — Dark Default (Obsidian Gym Ergonomics)
+   1. M3 Expressive Design Tokens — Matte Obsidian Dark
    -------------------------------------------------------------------------- */
-:root,
-[data-theme="dark"] {
+:root {
   color-scheme: dark;
 
   /* Neutral Matte Obsidian Tonal Surface Ladder */
@@ -115,66 +114,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   2. Complete Daylight Light Palette (Color.kt — Cool Alabaster)
-   -------------------------------------------------------------------------- */
-[data-theme="light"] {
-  color-scheme: light;
-
-  --md-surface-lowest: #ffffff;
-  --md-surface-dim: #d5d5dc;
-  --md-surface: #f4f4f6;
-  --md-surface-low: #ececf0;
-  --md-surface-container: #e4e4ea;
-  --md-surface-high: #dcdce3;
-  --md-surface-highest: #d4d4dc;
-  --md-surface-bright: #fafafc;
-
-  --md-primary: #c81022;
-  --md-primary-hover: #df162a;
-  --md-on-primary: #ffffff;
-  --md-primary-container: #ffd9dc;
-  --md-on-primary-container: #410008;
-
-  --md-secondary: #3d3d46;
-  --md-on-secondary: #ffffff;
-  --md-secondary-container: #e4e4ec;
-  --md-on-secondary-container: #19191f;
-
-  --md-tertiary: #0e7490;
-  --md-on-tertiary: #ffffff;
-  --md-tertiary-container: #ccf4f0;
-  --md-on-tertiary-container: #042f2e;
-
-  --md-warning: #d98200;
-  --md-on-warning: #1e1200;
-  --md-warning-container: #ffe8b5;
-  --md-on-warning-container: #2e1d00;
-
-  --md-success: #057a55;
-  --md-success-container: #ccf7e5;
-  --md-on-success-container: #012e1f;
-
-  --md-on-surface: #111113;
-  --md-on-surface-variant: #494954;
-  --md-outline: #6f6f7c;
-  --md-outline-variant: #ceced8;
-
-  --phase-work-canvas: #fff4f5;
-  --phase-work-track: #f5cfd3;
-  --phase-rest-canvas: #eefbfa;
-  --phase-rest-track: #c2eae6;
-  --phase-warn-canvas: #fff8ea;
-  --phase-warn-track: #f3ddb0;
-
-  --nav-glass: rgba(255, 255, 255, 0.84);
-  --hero-aura-crimson: rgba(200, 16, 34, 0.08);
-  --hero-aura-teal: rgba(14, 116, 144, 0.08);
-  --card-shadow: 0 18px 36px -24px rgba(17, 17, 19, 0.14);
-  --primary-glow: 0 14px 28px -12px rgba(200, 16, 34, 0.45);
-}
-
-/* --------------------------------------------------------------------------
-   3. Base & Accessibility
+   2. Base & Accessibility
    -------------------------------------------------------------------------- */
 *,
 *::before,
@@ -397,48 +337,6 @@ a:hover {
   border-radius: var(--shape-pill);
 }
 
-/* M3 Expressive Icon Toggle Button (Dark / Light Theme) */
-.theme-toggle {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  padding: 0;
-  border: 1px solid var(--md-outline-variant);
-  border-radius: var(--shape-md);
-  background: var(--md-surface-container);
-  color: var(--md-on-surface);
-  cursor: pointer;
-  transition:
-    border-radius 320ms var(--spring-fast),
-    transform 240ms var(--spring-fast),
-    background-color 180ms var(--ease-effects);
-}
-
-.theme-toggle:hover {
-  background: var(--md-surface-high);
-  border-radius: var(--shape-pill);
-}
-
-.theme-toggle:active {
-  border-radius: var(--shape-sm);
-  transform: scale(0.92);
-}
-
-.theme-toggle svg {
-  width: 19px;
-  height: 19px;
-}
-
-[data-theme="dark"] .icon-moon {
-  display: none;
-}
-
-[data-theme="light"] .icon-sun {
-  display: none;
-}
-
 /* --------------------------------------------------------------------------
    5. M3 Expressive Typography Scale (Type.kt)
    -------------------------------------------------------------------------- */
@@ -528,8 +426,25 @@ h3 {
 .btn-row {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.75rem;
   margin-top: 1.85rem;
+}
+
+.store-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.store-badge-img {
+  height: 54px;
+  width: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 26px -16px rgba(0, 0, 0, 0.85);
+  user-select: none;
+  pointer-events: none;
 }
 
 .btn {
@@ -1002,6 +917,10 @@ h3 {
 
 .bento-card--medium {
   grid-column: span 5;
+}
+
+.bento-card--half {
+  grid-column: span 6;
 }
 
 .bento-card--tonal-crimson {
@@ -1545,7 +1464,8 @@ h3 {
 
   .bento-card,
   .bento-card--wide,
-  .bento-card--medium {
+  .bento-card--medium,
+  .bento-card--half {
     grid-column: span 12;
   }
 

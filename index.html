@@ -56,16 +56,6 @@
           </ul>
 
           <div class="header-controls">
-            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch Light or Dark theme" aria-pressed="false" title="Toggle Light / Dark theme">
-              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="4"/>
-                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-              </svg>
-              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-              </svg>
-            </button>
-
             <div class="segmented-pill" role="group" aria-label="Language selector">
               <span class="is-active" aria-current="true">EN</span>
               <a href="fr/index.html" hreflang="fr" lang="fr">FR</a>
@@ -83,12 +73,14 @@
           <span class="eyebrow eyebrow--crimson"><span class="eyebrow-dot" aria-hidden="true"></span>100% Offline &bull; Zero Ads &bull; Boxing &bull; Kickboxing &bull; Muay Thai</span>
           <h1>Shadowboxing &amp; heavy-bag coaching driven by <span class="text-crimson">real biomechanics</span>.</h1>
           <p class="lead">
-            No awkward random strike generators. Komboxr builds realistic combinations in real time around your stance, weight transfer, range, and ruleset &mdash; paired with a 3D visual coach and hands-free voice or whistle cues, even in basement gyms with zero signal.
+            No rigid playlists or awkward random lists. Komboxr automatically generates coherent combinations around your stance, weight transfers, fighting range, and discipline &mdash; unlocking billions of biomechanically sound possibilities, paired with a 3D visual coach and hands-free voice or whistle cues, 100% offline.
           </p>
 
           <div class="btn-row">
-            <span class="btn btn--primary btn--soon" aria-label="Coming soon on Google Play">Coming soon on Google Play</span>
-            <span class="btn btn--tonal btn--soon" aria-label="Coming soon on iOS">Coming soon on iOS</span>
+            <div class="store-badges" role="group" aria-label="Store availability">
+              <img class="store-badge-img" src="assets/coming-soon-google-play.png" alt="Coming soon to Google Play" width="144" height="54" decoding="async">
+              <img class="store-badge-img" src="assets/coming-soon-app-store.png" alt="Coming soon to App Store" width="144" height="54" decoding="async">
+            </div>
             <a class="btn btn--outlined" href="#pricing">Compare Free vs Pro</a>
           </div>
 
@@ -98,16 +90,16 @@
               <span class="stat-label">Combat techniques</span>
             </div>
             <div class="stat-card">
-              <span class="stat-value stat-value--accent">15</span>
+              <span class="stat-value stat-value--accent">1B+</span>
+              <span class="stat-label">Valid combinations</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">15</span>
               <span class="stat-label">Tactical focuses</span>
             </div>
             <div class="stat-card">
               <span class="stat-value">14</span>
               <span class="stat-label">Built-in languages</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-value">0</span>
-              <span class="stat-label">Ads or trackers</span>
             </div>
           </div>
         </div>
@@ -179,9 +171,9 @@
         <div class="bento-grid">
           <article class="bento-card bento-card--wide bento-card--tonal-crimson">
             <div class="m3-badge m3-badge--crimson">01</div>
-            <h3>Deterministic Biomechanics</h3>
+            <h3>Automatic Biomechanical Combinations</h3>
             <p>
-              Tracks Orthodox &amp; Southpaw parity (including stance switches and diamond steps), range transitions, head/body level changes, and kinetic recovery &mdash; zero nonsensical combinations across 73 combat techniques.
+              Generates coherent combinations on the fly around your stance (Orthodox &amp; Southpaw, including stance switches and diamond steps), weight transfers, fighting range, and discipline &mdash; unlocking billions of realistic possibilities across 73 combat techniques so no two sessions ever feel scripted.
             </p>
           </article>
 
@@ -193,8 +185,24 @@
             </p>
           </article>
 
+          <article class="bento-card bento-card--half">
+            <div class="m3-badge m3-badge--arch">03</div>
+            <h3>KomboLab &mdash; Custom Combo Studio</h3>
+            <p>
+              Inspect all 73 moves in 3D, craft your own combinations in <strong>Assisted</strong> (biomechanics-guided) or <strong>Free</strong> mode with live 3D looping, doubled &amp; counter modifiers, and save them to your personal library.
+            </p>
+          </article>
+
+          <article class="bento-card bento-card--half bento-card--tonal-teal">
+            <div class="m3-badge m3-badge--success">04</div>
+            <h3>KomboFlow &mdash; Round-by-Round Sessions</h3>
+            <p>
+              Build fully tailored workouts up to <strong>30 rounds</strong>: mix Freestyle, Coaching, and your saved KomboLab drills round by round with independent timers, signals, arsenals, focuses, exclusions, and drag-and-drop ordering.
+            </p>
+          </article>
+
           <article class="bento-card">
-            <div class="m3-badge m3-badge--warning">03</div>
+            <div class="m3-badge m3-badge--warning">05</div>
             <h3>14 Surgical Exclusions</h3>
             <p>
               Recovering from a knee, hip, or shoulder injury, or training under specific rules? Exclude spinning strikes, elbows, clinch, head kicks, or evasions in a single tap &mdash; free for everyone.
@@ -202,14 +210,14 @@
           </article>
 
           <article class="bento-card">
-            <div class="m3-badge m3-badge--arch">04</div>
+            <div class="m3-badge m3-badge--crimson">06</div>
             <h3>3D Coach &amp; Hands-Free Audio</h3>
             <p>
               Follow every technique with a built-in 3D visual coach synced to native offline voice callouts (TTS) or crisp SoundPool whistle cues in Fixed, Random, or Progressive cadence.
             </p>
           </article>
 
-          <article class="bento-card bento-card--tonal-teal">
+          <article class="bento-card">
             <div class="m3-badge m3-badge--pill">100%</div>
             <h3>Offline, Private &amp; Health Connect</h3>
             <p>
@@ -246,7 +254,7 @@
           <span class="eyebrow eyebrow--crimson">Transparent Freemium &bull; Zero Ads</span>
           <h2>Train free forever, upgrade to Komboxr Pro for structured tactical coaching</h2>
           <p class="lead">
-            The full biomechanical engine &mdash; including all levels, 14 exclusions, 3D visual coach, and unlimited saved presets &mdash; is free with zero ads. Komboxr Pro unlocks all 15 Tactical Focuses (+ Dual-Focus) and Progressive audio cadence.
+            The full biomechanical engine &mdash; including all levels, 14 exclusions, 3D visual coach, and unlimited saved presets &mdash; is free with zero ads. Komboxr Pro unlocks all 15 Tactical Focuses (+ Dual-Focus), Progressive audio cadence, <strong>KomboLab</strong>, and <strong>KomboFlow</strong>.
           </p>
         </div>
 
@@ -257,11 +265,11 @@
             <p class="plan-price tabular">4.99 &euro; <span>/ month</span></p>
             <p class="plan-sub">No commitment &bull; Short fight camps</p>
             <ul class="plan-list">
-              <li>All 15 Tactical Focuses unlocked</li>
-              <li>Dual-Focus mode (combine 2 focuses in Intermediate &amp; Pro)</li>
+              <li>All 15 Tactical Focuses + Dual-Focus mode</li>
               <li>Progressive whistle &amp; voice cadence</li>
-              <li>Built-in offline gym grace period</li>
-              <li>Cancel anytime on your app store</li>
+              <li><strong>KomboLab</strong> (Assisted &amp; Free Combo Builder + Saved Kombos)</li>
+              <li><strong>KomboFlow</strong> (per-round custom workouts up to 30 rounds)</li>
+              <li>Built-in offline gym grace period &bull; Cancel anytime</li>
             </ul>
           </article>
 
@@ -274,8 +282,9 @@
               <li>7 days free for eligible new subscribers</li>
               <li>All 15 Tactical Focuses + Dual-Focus mode</li>
               <li>Progressive whistle &amp; voice cadence</li>
-              <li>Built-in offline gym grace period</li>
-              <li>50% off compared to monthly billing</li>
+              <li><strong>KomboLab</strong> (Assisted &amp; Free Combo Builder + Saved Kombos)</li>
+              <li><strong>KomboFlow</strong> (per-round custom workouts up to 30 rounds)</li>
+              <li>50% off vs monthly &bull; Offline gym grace period</li>
             </ul>
           </article>
         </div>
@@ -291,9 +300,9 @@
             </thead>
             <tbody>
               <tr>
-                <th scope="row">Dynamic real-time freestyle combos</th>
-                <td>Unlimited (up to 6 strikes) + free skip</td>
-                <td class="col-pro">Unlimited (up to 6 strikes) + free skip</td>
+                <th scope="row">Automatic real-time combinations</th>
+                <td>Unlimited (up to 6 strikes, up to 30 rounds) + free skip</td>
+                <td class="col-pro">Unlimited (up to 6 strikes, up to 30 rounds) + free skip</td>
               </tr>
               <tr>
                 <th scope="row">Disciplines, Custom Arsenals &amp; Difficulty Levels</th>
@@ -311,7 +320,7 @@
                 <td class="col-pro">Unlimited saved presets</td>
               </tr>
               <tr>
-                <th scope="row">3D Visual Coach, 14 Languages &amp; Health Connect</th>
+                <th scope="row">3D Visual Coach, Technique Viewer, 14 Languages &amp; Health Connect</th>
                 <td>Included</td>
                 <td class="col-pro">Included</td>
               </tr>
@@ -324,6 +333,16 @@
                 <th scope="row">Audio Cadence (Whistle &amp; Voice TTS)</th>
                 <td>Fixed &amp; Random cadence</td>
                 <td class="col-pro">+ <strong>Progressive cadence</strong> (gradual pace ramp-up)</td>
+              </tr>
+              <tr>
+                <th scope="row">KomboLab (Combo Builder &amp; Saved Kombos)</th>
+                <td>&mdash;</td>
+                <td class="col-pro"><strong>Assisted &amp; Free Builder</strong> (3D loop, doubled &amp; counter) + <strong>Saved Kombos</strong></td>
+              </tr>
+              <tr>
+                <th scope="row">KomboFlow (Round-by-Round Custom Sessions)</th>
+                <td>&mdash;</td>
+                <td class="col-pro"><strong>Full hybrid rounds</strong> (Freestyle, Coaching &amp; KomboLab, up to 30 rounds)</td>
               </tr>
             </tbody>
           </table>

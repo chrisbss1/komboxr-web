@@ -1,37 +1,9 @@
 /* Progressive enhancement for Komboxr M3 Expressive site:
-   1. Dark / Light theme switch (defaults to Obsidian Dark, zero cookies)
-   2. Interactive WORK / REST / 30s FINISH preview on the hero phone card */
+   Interactive WORK / REST / 30s FINISH preview on the hero phone card */
 (function () {
   var root = document.documentElement;
-  var saved = null;
-  try {
-    saved = window.localStorage.getItem("komboxr_theme");
-  } catch (e) {}
-
-  if (saved === "light" || saved === "dark") {
-    root.setAttribute("data-theme", saved);
-  } else {
-    root.setAttribute("data-theme", "dark");
-  }
 
   document.addEventListener("DOMContentLoaded", function () {
-    var toggle = document.querySelector("[data-theme-toggle]");
-    if (toggle) {
-      var syncToggle = function () {
-        var isLight = root.getAttribute("data-theme") === "light";
-        toggle.setAttribute("aria-pressed", String(isLight));
-      };
-      syncToggle();
-      toggle.addEventListener("click", function () {
-        var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-        root.setAttribute("data-theme", next);
-        try {
-          window.localStorage.setItem("komboxr_theme", next);
-        } catch (e) {}
-        syncToggle();
-      });
-    }
-
     var screen = document.querySelector("[data-phone-screen]");
     if (!screen) return;
 
