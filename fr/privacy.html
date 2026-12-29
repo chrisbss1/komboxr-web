@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,145 +12,184 @@
   <link rel="alternate" hreflang="fr" href="privacy.html">
   <link rel="alternate" hreflang="x-default" href="../privacy.html">
   <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/app.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
 
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-link" href="index.html" aria-label="Accueil Komboxr">
-        <img src="../assets/komboxr-logo.svg" alt="KOMBOXR" width="221" height="26">
-      </a>
-      <nav class="nav-group" aria-label="Navigation principale">
-        <ul class="nav-links">
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="privacy.html" aria-current="page">Confidentialit&eacute;</a></li>
-          <li><a href="terms.html">CGU</a></li>
-          <li><a href="support.html">Support</a></li>
-        </ul>
-        <div class="lang-switch" role="group" aria-label="S&eacute;lecteur de langue">
-          <a href="../privacy.html" hreflang="en" lang="en">EN</a>
-          <span class="is-active" aria-current="true">FR</span>
-        </div>
-      </nav>
+    <div class="container">
+      <div class="header-bar">
+        <a class="brand-link" href="index.html" aria-label="Accueil Komboxr">
+          <svg class="brand-wordmark" viewBox="0 0 272 32" role="img" aria-label="KOMBOXR">
+            <g>
+              <path fill="currentColor" d="M43.62,1.10L19.37,15.75L19.17,15.55L22.00,4.23L12.00,4.23L13.52,7.97L13.62,8.88L8.06,30.90L15.43,30.90L17.05,24.33L27.35,16.66L27.56,16.76L23.41,21.51L23.41,21.81L28.16,30.90L36.65,30.90L28.67,15.75L38.26,8.68L41.09,8.88Z"/>
+              <path fill="currentColor" d="M7.96,9.89L2.00,13.12L4.12,19.59L10.08,16.25Z"/>
+              <path class="mark-accent" d="M45.43,20.19L45.43,21.71L46.44,28.58L46.75,29.59L48.77,30.19L52.00,30.80L56.14,30.80L57.66,30.39L58.57,29.89L60.08,28.07L60.59,25.95L60.48,23.83L59.88,21.00L59.07,19.79L57.96,18.98L56.85,18.58L55.43,18.58L52.10,19.38L51.49,19.38L51.19,19.08L51.29,18.58L51.60,18.37L54.63,17.77L54.02,16.66L53.41,16.35L51.90,16.35L49.98,16.96L47.45,18.37Z"/>
+              <path class="mark-accent" d="M49.27,5.65L47.86,7.06L46.85,8.47L45.23,11.91L45.54,12.82L48.16,16.76L50.59,15.65L53.01,15.24L54.42,15.75L55.23,16.56L55.64,17.46L58.36,17.97L59.78,17.16L60.89,16.15L61.70,14.84L62.00,13.83L61.90,11.30L60.48,8.07L58.77,5.85L57.56,5.24L55.84,5.24L53.92,6.15L53.31,6.76L52.91,7.57L52.91,9.08L53.92,11.71L55.54,14.13L56.85,14.94L57.86,14.94L59.17,14.23L59.78,14.74L59.58,15.14L57.96,15.95L56.65,15.95L55.43,15.34L53.92,13.63L52.51,11.00L52.20,9.99L50.59,11.71L50.18,11.71L49.88,11.30L50.18,10.70L51.80,8.98L51.80,7.77L52.30,6.45L53.72,5.04L53.01,4.43L51.90,4.23L50.59,4.74Z"/>
+              <path class="mark-accent" d="M44.32,21.20L41.19,21.61L40.69,21.81L40.28,22.41L41.19,28.88L41.80,29.59L42.20,29.69L45.54,29.18Z"/>
+              <path class="mark-accent" d="M44.73,13.32L41.90,15.04L41.39,15.85L41.70,16.66L44.02,20.19L46.24,18.07L47.25,17.36Z"/>
+            </g>
+            <g transform="translate(72, 4)">
+              <path fill="currentColor" fill-rule="evenodd" d="M7.13,1.00L8.40,4.67L3.75,22.72L9.96,22.86L11.79,15.81L10.94,14.40L15.74,14.26L20.53,22.86L27.58,23.00L21.94,11.58L32.38,1.00L25.19,1.00L16.72,9.46L13.48,9.18L15.46,1.00Z"/>
+              <path fill="currentColor" fill-rule="evenodd" d="M35.90,2.69L34.21,5.09L30.69,19.33L31.53,21.45L33.22,22.58L35.34,23.00L47.75,23.00L50.43,22.44L52.40,21.17L54.24,18.49L57.34,6.36L57.48,4.38L56.78,2.55L55.65,1.56L53.96,1.00L39.43,1.00Z M37.46,5.94L50.15,5.94L50.85,6.50L48.46,16.94L47.75,17.78L38.44,18.06L37.46,17.36L39.57,7.77L37.60,6.50Z"/>
+              <path fill="currentColor" fill-rule="evenodd" d="M61.01,1.00L62.28,4.81L57.76,22.15L57.90,23.00L63.83,22.72L67.07,10.03L70.17,17.22L70.88,17.92L74.83,17.78L81.88,10.31L78.92,22.86L84.98,22.86L90.34,1.00L83.71,1.00L74.26,11.44L69.61,1.00Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M93.44,1.00L94.43,5.09L90.06,22.86L107.40,23.00L110.08,22.44L111.92,21.31L113.47,19.05L114.17,15.67L114.03,13.41L112.48,11.44L114.60,9.60L115.72,6.92L116.15,4.67L115.44,2.41L112.76,1.00Z M97.25,17.92L98.52,13.97L107.54,13.97L108.11,14.68L107.69,16.94L106.56,18.21L97.81,18.35Z M97.25,5.79L108.67,5.65L109.52,6.36L109.10,8.62L107.83,9.60L99.93,9.74L99.51,9.32L99.65,7.49Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M122.78,2.27L120.52,4.95L116.99,18.06L117.42,21.17L118.69,22.29L120.94,23.00L134.20,23.00L136.74,22.44L138.71,21.17L140.40,18.77L143.79,5.94L143.22,2.83L142.10,1.71L140.40,1.00L125.74,1.00Z M124.04,5.94L136.46,5.94L137.16,6.50L135.47,14.26L134.20,17.64L133.21,18.06L124.61,18.06L123.76,17.50L123.62,16.65L125.74,8.76L125.74,7.77L123.76,6.36Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M146.75,1.00L152.39,12.00L141.67,22.86L148.72,22.86L155.21,16.51L155.78,16.79L159.16,22.86L166.21,22.86L160.29,11.58L170.72,1.14L163.96,1.00L157.19,7.21L153.94,1.00Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M172.98,1.00L174.11,4.95L169.74,22.86L175.66,22.86L177.35,16.51L178.34,15.81L182.57,15.95L186.52,23.00L192.87,22.86L189.48,15.95L192.58,14.40L194.56,11.86L196.25,5.23L195.69,2.69L194.42,1.56L192.87,1.00Z M176.93,5.94L188.78,5.79L189.48,6.50L188.92,9.74L187.65,11.01L179.47,11.15L178.76,10.73L179.33,7.63Z"/>
+            </g>
+          </svg>
+        </a>
+
+        <nav class="nav-group" aria-label="Navigation principale">
+          <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="privacy.html" aria-current="page">Confidentialit&eacute;</a></li>
+            <li><a href="terms.html">CGU</a></li>
+            <li><a href="support.html">Support</a></li>
+          </ul>
+          <div class="header-controls">
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Basculer entre le th&egrave;me clair et sombre" aria-pressed="false" title="Th&egrave;me clair / sombre">
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+            </button>
+            <div class="segmented-pill" role="group" aria-label="S&eacute;lecteur de langue">
+              <a href="../privacy.html" hreflang="en" lang="en">EN</a>
+              <span class="is-active" aria-current="true">FR</span>
+            </div>
+          </div>
+        </nav>
+      </div>
     </div>
   </header>
 
   <main id="main">
     <section class="page-hero">
       <div class="container--prose">
-        <span class="eyebrow">Vie Priv&eacute;e &bull; 100 % sur l&rsquo;appareil</span>
-        <h1>Politique de Confidentialit&eacute;</h1>
-        <div class="meta-row">
-          <span><strong>Derni&egrave;re mise &agrave; jour :</strong> {{LAST_UPDATED_FR}}</span>
-          <span><strong>&Eacute;diteur / Responsable de traitement :</strong> {{PUBLISHER_NAME}}</span>
-          <span><strong>Contact :</strong> <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a></span>
+        <div class="page-hero-card">
+          <span class="eyebrow">Vie Priv&eacute;e &bull; 100 % sur l&rsquo;appareil</span>
+          <h1>Politique de Confidentialit&eacute;</h1>
+          <div class="meta-row">
+            <span class="meta-chip"><strong>Derni&egrave;re mise &agrave; jour :</strong> {{LAST_UPDATED_FR}}</span>
+            <span class="meta-chip"><strong>&Eacute;diteur :</strong> {{PUBLISHER_NAME}}</span>
+            <span class="meta-chip"><strong>Contact :</strong> <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a></span>
+          </div>
         </div>
       </div>
     </section>
 
     <article class="container--prose prose">
-      <p>
-        <strong>Komboxr</strong> (<span class="code-chip">com.komboxr.app</span>) est une application d&rsquo;entra&icirc;nement aux sports de combat con&ccedil;ue selon une architecture <strong>100 % locale (offline-first)</strong>. Nous ne cr&eacute;ons aucun compte utilisateur, n&rsquo;affichons aucune publicit&eacute; et ne collectons, ne vendons ni ne partageons vos donn&eacute;es personnelles sur des serveurs externes.
-      </p>
-
-      <h2>1. Donn&eacute;es que nous NE collectons PAS</h2>
-      <ul>
-        <li>Aucune inscription, nom, adresse e-mail, num&eacute;ro de t&eacute;l&eacute;phone ou mot de passe n&rsquo;est requis pour utiliser Komboxr.</li>
-        <li>Aucun SDK publicitaire, aucun traceur comportemental, aucune g&eacute;olocalisation et aucun outil d&rsquo;analytics tiers ne collecte votre activit&eacute; sportive.</li>
-        <li>Vos combinaisons, garde, niveau, focus tactiques, exclusions et presets ne quittent <strong>jamais</strong> votre appareil.</li>
-      </ul>
-
-      <h2>2. Donn&eacute;es stock&eacute;es localement sur votre appareil</h2>
-      <p>
-        Pour fonctionner de mani&egrave;re fiable hors-ligne, Komboxr enregistre uniquement en local sur votre t&eacute;l&eacute;phone (base locale Android Room et pr&eacute;f&eacute;rences locales de l&rsquo;appareil) :
-      </p>
-      <ul>
-        <li>Vos pr&eacute;f&eacute;rences d&rsquo;application (langue choisie parmi les 14 langues int&eacute;gr&eacute;es, garde Orthodoxe/Fausse garde, th&egrave;me, r&eacute;glages audio/TTS et visibilit&eacute; du coach visuel 3D).</li>
-        <li>Vos profils de coaching pr&eacute;configur&eacute;s (<em>presets</em>) et r&eacute;glages de s&eacute;ance.</li>
-        <li>Un cache local chiffr&eacute; de votre statut d&rsquo;abonnement <strong>Komboxr Pro</strong> afin de permettre aux abonn&eacute;s actifs de s&rsquo;entra&icirc;ner hors-ligne dans les salles sans r&eacute;seau.</li>
-      </ul>
-
-      <h2>3. Int&eacute;gration Android Health Connect (et futur Apple Health)</h2>
-      <p>
-        Komboxr propose une synchronisation <strong>strictement optionnelle</strong> avec <strong>Android Health Connect</strong> (et, sur la future version iOS, Apple Health). Les autorisations Health Connect ne sont demand&eacute;es que si vous activez explicitement la synchronisation dans les r&eacute;glages. Lorsqu&rsquo;elles sont accord&eacute;es, Komboxr utilise uniquement :
-      </p>
-      <ul>
-        <li><span class="code-chip">android.permission.health.WRITE_EXERCISE</span> &mdash; enregistrer vos s&eacute;ances termin&eacute;es dans Komboxr (type d&rsquo;exercice, heure de d&eacute;but et de fin, dur&eacute;e, titre/r&eacute;sum&eacute; de la s&eacute;ance) dans Health Connect.</li>
-        <li><span class="code-chip">android.permission.health.READ_EXERCISE</span> &mdash; consulter vos s&eacute;ances d&rsquo;exercice enregistr&eacute;es afin d&rsquo;afficher votre suivi dans l&rsquo;application et d&rsquo;&eacute;viter les doublons.</li>
-      </ul>
-
-      <div class="callout">
+      <div class="prose-card">
         <p>
-          <strong>Engagement strict &mdash; Politique d&rsquo;utilisation limit&eacute;e (Health Connect Limited Use) :</strong> L&rsquo;utilisation des informations re&ccedil;ues de Health Connect respecte int&eacute;gralement la <a href="https://support.google.com/googleplay/android-developer/answer/9888170" target="_blank" rel="noopener noreferrer">Politique relative aux autorisations Health Connect</a>, y compris les exigences d&rsquo;utilisation limit&eacute;e (<em>Limited Use</em>).
+          <strong>Komboxr</strong> (<span class="code-chip">com.komboxr.app</span>) est une application d&rsquo;entra&icirc;nement aux sports de combat con&ccedil;ue selon une architecture <strong>100 % locale (offline-first)</strong>. Nous ne cr&eacute;ons aucun compte utilisateur, n&rsquo;affichons aucune publicit&eacute; et ne collectons, ne vendons ni ne partageons vos donn&eacute;es personnelles sur des serveurs externes.
+        </p>
+
+        <h2>1. Donn&eacute;es que nous NE collectons PAS</h2>
+        <ul>
+          <li>Aucune inscription, nom, adresse e-mail, num&eacute;ro de t&eacute;l&eacute;phone ou mot de passe n&rsquo;est requis pour utiliser Komboxr.</li>
+          <li>Aucun SDK publicitaire, aucun traceur comportemental, aucune g&eacute;olocalisation et aucun outil d&rsquo;analytics tiers ne collecte votre activit&eacute; sportive.</li>
+          <li>Vos combinaisons, garde, niveau, focus tactiques, exclusions et presets ne quittent <strong>jamais</strong> votre appareil.</li>
+        </ul>
+
+        <h2>2. Donn&eacute;es stock&eacute;es localement sur votre appareil</h2>
+        <p>
+          Pour fonctionner de mani&egrave;re fiable hors-ligne, Komboxr enregistre uniquement en local sur votre t&eacute;l&eacute;phone (base locale Android Room et pr&eacute;f&eacute;rences locales de l&rsquo;appareil) :
+        </p>
+        <ul>
+          <li>Vos pr&eacute;f&eacute;rences d&rsquo;application (langue choisie parmi les 14 langues int&eacute;gr&eacute;es, garde Orthodoxe/Fausse garde, th&egrave;me, r&eacute;glages audio/TTS et visibilit&eacute; du coach visuel 3D).</li>
+          <li>Vos profils de coaching pr&eacute;configur&eacute;s (<em>presets</em>) et r&eacute;glages de s&eacute;ance.</li>
+          <li>Un cache local chiffr&eacute; de votre statut d&rsquo;abonnement <strong>Komboxr Pro</strong> afin de permettre aux abonn&eacute;s actifs de s&rsquo;entra&icirc;ner hors-ligne dans les salles sans r&eacute;seau.</li>
+        </ul>
+
+        <h2>3. Int&eacute;gration Android Health Connect (et futur Apple Health)</h2>
+        <p>
+          Komboxr propose une synchronisation <strong>strictement optionnelle</strong> avec <strong>Android Health Connect</strong> (et, sur la future version iOS, Apple Health). Les autorisations Health Connect ne sont demand&eacute;es que si vous activez explicitement la synchronisation dans les r&eacute;glages. Lorsqu&rsquo;elles sont accord&eacute;es, Komboxr utilise uniquement :
+        </p>
+        <ul>
+          <li><span class="code-chip">android.permission.health.WRITE_EXERCISE</span> &mdash; enregistrer vos s&eacute;ances termin&eacute;es dans Komboxr (type d&rsquo;exercice, heure de d&eacute;but et de fin, dur&eacute;e, titre/r&eacute;sum&eacute; de la s&eacute;ance) dans Health Connect.</li>
+          <li><span class="code-chip">android.permission.health.READ_EXERCISE</span> &mdash; consulter vos s&eacute;ances d&rsquo;exercice enregistr&eacute;es afin d&rsquo;afficher votre suivi dans l&rsquo;application et d&rsquo;&eacute;viter les doublons.</li>
+        </ul>
+
+        <div class="callout">
+          <p>
+            <strong>Engagement strict &mdash; Politique d&rsquo;utilisation limit&eacute;e (Health Connect Limited Use) :</strong> L&rsquo;utilisation des informations re&ccedil;ues de Health Connect respecte int&eacute;gralement la <a href="https://support.google.com/googleplay/android-developer/answer/9888170" target="_blank" rel="noopener noreferrer">Politique relative aux autorisations Health Connect</a>, y compris les exigences d&rsquo;utilisation limit&eacute;e (<em>Limited Use</em>).
+          </p>
+        </div>
+
+        <p>En particulier, vos donn&eacute;es d&rsquo;exercice Health Connect :</p>
+        <ul>
+          <li>restent <strong>100 % sur votre appareil</strong> en permanence ;</li>
+          <li>ne sont <strong>jamais transmises</strong> &agrave; nos serveurs ni &agrave; aucun tiers externe ;</li>
+          <li>ne sont <strong>jamais vendues, lou&eacute;es ni utilis&eacute;es</strong> &agrave; des fins publicitaires, marketing ou de profilage.</li>
+        </ul>
+        <p>
+          Vous pouvez r&eacute;voquer cet acc&egrave;s &agrave; tout moment depuis votre t&eacute;l&eacute;phone : <strong>Param&egrave;tres Android &rarr; S&eacute;curit&eacute; et confidentialit&eacute; &rarr; Confidentialit&eacute; &rarr; Health Connect &rarr; Autorisations des applis &rarr; Komboxr</strong>.
+        </p>
+
+        <h2>4. Achats Int&eacute;gr&eacute;s et Abonnements (Google Play / Apple App Store)</h2>
+        <p>
+          Les paiements pour <strong>Komboxr Pro</strong> (abonnement mensuel ou abonnement annuel avec essai gratuit de 7 jours) sont trait&eacute;s exclusivement par <strong>Google Play Billing</strong> (Android) ou l&rsquo;<strong>Apple App Store</strong> (iOS).
+        </p>
+        <ul>
+          <li>Nous n&rsquo;avons <strong>jamais</strong> acc&egrave;s &agrave; votre num&eacute;ro de carte bancaire, vos coordonn&eacute;es bancaires ni votre adresse de facturation.</li>
+          <li>Les boutiques traitent vos informations de transaction selon leurs propres politiques de confidentialit&eacute; : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialit&eacute; Google</a> et <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Politique de confidentialit&eacute; Apple</a>.</li>
+          <li>Komboxr v&eacute;rifie localement votre droit d&rsquo;acc&egrave;s actif via la biblioth&egrave;que de facturation officielle uniquement pour d&eacute;bloquer les fonctionnalit&eacute;s Komboxr Pro.</li>
+        </ul>
+
+        <h2>5. Autorisations syst&egrave;me utilis&eacute;es sur l&rsquo;appareil</h2>
+        <ul>
+          <li><strong>Service m&eacute;dia de premier plan, maintien d&rsquo;&eacute;veil, vibration et notifications</strong> (<span class="code-chip">FOREGROUND_SERVICE_MEDIA_PLAYBACK</span>, <span class="code-chip">WAKE_LOCK</span>, <span class="code-chip">VIBRATE</span>, <span class="code-chip">POST_NOTIFICATIONS</span>) : utilis&eacute;s uniquement pour maintenir le chronom&egrave;tre de round, le sifflet, les vibrations et les annonces vocales actifs lorsque l&rsquo;&eacute;cran est verrouill&eacute; ou l&rsquo;application en arri&egrave;re-plan.</li>
+          <li><strong>Synth&egrave;se vocale (TTS)</strong> : repose exclusivement sur le moteur vocal natif d&eacute;j&agrave; pr&eacute;sent sur votre appareil.</li>
+        </ul>
+
+        <h2>6. Confidentialit&eacute; des mineurs</h2>
+        <p>
+          Komboxr ne collecte sciemment aucune donn&eacute;e personnelle d&rsquo;enfants de moins de 13 ans (ou de l&rsquo;&acirc;ge minimum de consentement num&eacute;rique applicable dans votre pays, par exemple 15 ans en France). L&rsquo;application fonctionnant sans compte ni serveur de suivi, aucune donn&eacute;e personnelle n&rsquo;est collect&eacute;e quel que soit l&rsquo;&acirc;ge.
+        </p>
+
+        <h2 id="data-deletion">7. Conservation, suppression des donn&eacute;es et vos droits (RGPD / CCPA)</h2>
+        <p>
+          Parce que nous n&rsquo;h&eacute;bergeons aucun compte ni aucune base de donn&eacute;es utilisateur sur serveur distant, vous gardez un contr&ocirc;le total et imm&eacute;diat sur vos donn&eacute;es locales :
+        </p>
+        <ul>
+          <li><strong>Supprimer toutes les donn&eacute;es locales Komboxr :</strong> ouvrez <strong>Param&egrave;tres du t&eacute;l&eacute;phone &rarr; Applications &rarr; Komboxr &rarr; Stockage &rarr; Effacer les donn&eacute;es</strong>, ou d&eacute;sinstallez Komboxr.</li>
+          <li><strong>Supprimer les s&eacute;ances synchronis&eacute;es dans Health Connect :</strong> ouvrez l&rsquo;application <strong>Health Connect</strong> et supprimez les entr&eacute;es d&rsquo;exercice enregistr&eacute;es par Komboxr.</li>
+          <li><strong>G&eacute;rer vos abonnements :</strong> la d&eacute;sinstallation efface vos donn&eacute;es locales mais ne r&eacute;silie pas un abonnement Google Play ou Apple actif (voir <a href="terms.html#cancellation">Modalit&eacute;s d&rsquo;annulation</a>).</li>
+        </ul>
+        <p>
+          Si vous nous &eacute;crivez &agrave; <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a> pour du support, votre e-mail est utilis&eacute; uniquement pour vous r&eacute;pondre et supprim&eacute; sur simple demande. Conform&eacute;ment au RGPD (UE) et aux lois locales applicables, vous pouvez nous contacter &agrave; tout moment et disposez du droit d&rsquo;introduire une r&eacute;clamation aupr&egrave;s de votre autorit&eacute; de contr&ocirc;le (ex. la CNIL en France).
+        </p>
+
+        <h2>8. Modifications de cette politique</h2>
+        <p>
+          Nous pouvons mettre &agrave; jour cette Politique de Confidentialit&eacute; lors d&rsquo;&eacute;volutions de l&rsquo;application (par exemple lors du lancement de la version iOS). La date de derni&egrave;re mise &agrave; jour en haut de page indique la version en vigueur.
+        </p>
+
+        <h2>9. Contact</h2>
+        <p>
+          Pour toute question relative &agrave; la confidentialit&eacute;, contactez <strong>{{PUBLISHER_NAME}}</strong> &agrave; <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a>.
         </p>
       </div>
-
-      <p>En particulier, vos donn&eacute;es d&rsquo;exercice Health Connect :</p>
-      <ul>
-        <li>restent <strong>100 % sur votre appareil</strong> en permanence ;</li>
-        <li>ne sont <strong>jamais transmises</strong> &agrave; nos serveurs ni &agrave; aucun tiers externe ;</li>
-        <li>ne sont <strong>jamais vendues, lou&eacute;es ni utilis&eacute;es</strong> &agrave; des fins publicitaires, marketing ou de profilage.</li>
-      </ul>
-      <p>
-        Vous pouvez r&eacute;voquer cet acc&egrave;s &agrave; tout moment depuis votre t&eacute;l&eacute;phone : <strong>Param&egrave;tres Android &rarr; S&eacute;curit&eacute; et confidentialit&eacute; &rarr; Confidentialit&eacute; &rarr; Health Connect &rarr; Autorisations des applis &rarr; Komboxr</strong>.
-      </p>
-
-      <h2>4. Achats Int&eacute;gr&eacute;s et Abonnements (Google Play / Apple App Store)</h2>
-      <p>
-        Les paiements pour <strong>Komboxr Pro</strong> (abonnement mensuel ou abonnement annuel avec essai gratuit de 7 jours) sont trait&eacute;s exclusivement par <strong>Google Play Billing</strong> (Android) ou l&rsquo;<strong>Apple App Store</strong> (iOS).
-      </p>
-      <ul>
-        <li>Nous n&rsquo;avons <strong>jamais</strong> acc&egrave;s &agrave; votre num&eacute;ro de carte bancaire, vos coordonn&eacute;es bancaires ni votre adresse de facturation.</li>
-        <li>Les boutiques traitent vos informations de transaction selon leurs propres politiques de confidentialit&eacute; : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialit&eacute; Google</a> et <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Politique de confidentialit&eacute; Apple</a>.</li>
-        <li>Komboxr v&eacute;rifie localement votre droit d&rsquo;acc&egrave;s actif via la biblioth&egrave;que de facturation officielle uniquement pour d&eacute;bloquer les fonctionnalit&eacute;s Komboxr Pro.</li>
-      </ul>
-
-      <h2>5. Autorisations syst&egrave;me utilis&eacute;es sur l&rsquo;appareil</h2>
-      <ul>
-        <li><strong>Service m&eacute;dia de premier plan, maintien d&rsquo;&eacute;veil, vibration et notifications</strong> (<span class="code-chip">FOREGROUND_SERVICE_MEDIA_PLAYBACK</span>, <span class="code-chip">WAKE_LOCK</span>, <span class="code-chip">VIBRATE</span>, <span class="code-chip">POST_NOTIFICATIONS</span>) : utilis&eacute;s uniquement pour maintenir le chronom&egrave;tre de round, le sifflet, les vibrations et les annonces vocales actifs lorsque l&rsquo;&eacute;cran est verrouill&eacute; ou l&rsquo;application en arri&egrave;re-plan.</li>
-        <li><strong>Synth&egrave;se vocale (TTS)</strong> : repose exclusivement sur le moteur vocal natif d&eacute;j&agrave; pr&eacute;sent sur votre appareil.</li>
-      </ul>
-
-      <h2>6. Confidentialit&eacute; des mineurs</h2>
-      <p>
-        Komboxr ne collecte sciemment aucune donn&eacute;e personnelle d&rsquo;enfants de moins de 13 ans (ou de l&rsquo;&acirc;ge minimum de consentement num&eacute;rique applicable dans votre pays, par exemple 15 ans en France). L&rsquo;application fonctionnant sans compte ni serveur de suivi, aucune donn&eacute;e personnelle n&rsquo;est collect&eacute;e quel que soit l&rsquo;&acirc;ge.
-      </p>
-
-      <h2 id="data-deletion">7. Conservation, suppression des donn&eacute;es et vos droits (RGPD / CCPA)</h2>
-      <p>
-        Parce que nous n&rsquo;h&eacute;bergeons aucun compte ni aucune base de donn&eacute;es utilisateur sur serveur distant, vous gardez un contr&ocirc;le total et imm&eacute;diat sur vos donn&eacute;es locales :
-      </p>
-      <ul>
-        <li><strong>Supprimer toutes les donn&eacute;es locales Komboxr :</strong> ouvrez <strong>Param&egrave;tres du t&eacute;l&eacute;phone &rarr; Applications &rarr; Komboxr &rarr; Stockage &rarr; Effacer les donn&eacute;es</strong>, ou d&eacute;sinstallez Komboxr.</li>
-        <li><strong>Supprimer les s&eacute;ances synchronis&eacute;es dans Health Connect :</strong> ouvrez l&rsquo;application <strong>Health Connect</strong> et supprimez les entr&eacute;es d&rsquo;exercice enregistr&eacute;es par Komboxr.</li>
-        <li><strong>G&eacute;rer vos abonnements :</strong> la d&eacute;sinstallation efface vos donn&eacute;es locales mais ne r&eacute;silie pas un abonnement Google Play ou Apple actif (voir <a href="terms.html#cancellation">Modalit&eacute;s d&rsquo;annulation</a>).</li>
-      </ul>
-      <p>
-        Si vous nous &eacute;crivez &agrave; <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a> pour du support, votre e-mail est utilis&eacute; uniquement pour vous r&eacute;pondre et supprim&eacute; sur simple demande. Conform&eacute;ment au RGPD (UE) et aux lois locales applicables, vous pouvez nous contacter &agrave; tout moment et disposez du droit d&rsquo;introduire une r&eacute;clamation aupr&egrave;s de votre autorit&eacute; de contr&ocirc;le (ex. la CNIL en France).
-      </p>
-
-      <h2>8. Modifications de cette politique</h2>
-      <p>
-        Nous pouvons mettre &agrave; jour cette Politique de Confidentialit&eacute; lors d&rsquo;&eacute;volutions de l&rsquo;application (par exemple lors du lancement de la version iOS). La date de derni&egrave;re mise &agrave; jour en haut de page indique la version en vigueur.
-      </p>
-
-      <h2>9. Contact</h2>
-      <p>
-        Pour toute question relative &agrave; la confidentialit&eacute;, contactez <strong>{{PUBLISHER_NAME}}</strong> &agrave; <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a>.
-      </p>
     </article>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>&copy; 2026 {{PUBLISHER_NAME}} &mdash; Komboxr.</div>
-      <ul class="footer-links">
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="terms.html">CGU &amp; Abonnements</a></li>
-        <li><a href="support.html">Support &amp; FAQ</a></li>
-        <li><a href="../privacy.html" hreflang="en" lang="en">English version</a></li>
-      </ul>
+    <div class="container">
+      <div class="footer-card">
+        <div>&copy; 2026 {{PUBLISHER_NAME}} &mdash; Komboxr.</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="terms.html">CGU &amp; Abonnements</a></li>
+          <li><a href="support.html">Support &amp; FAQ</a></li>
+          <li><a href="../privacy.html" hreflang="en" lang="en">English version</a></li>
+        </ul>
+      </div>
     </div>
   </footer>
 </body>

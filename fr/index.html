@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,28 +16,63 @@
   <link rel="alternate" hreflang="fr" href="index.html">
   <link rel="alternate" hreflang="x-default" href="../index.html">
   <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/app.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
 
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-link" href="index.html" aria-label="Accueil Komboxr">
-        <img src="../assets/komboxr-logo.svg" alt="KOMBOXR" width="221" height="26">
-      </a>
-      <nav class="nav-group" aria-label="Navigation principale">
-        <ul class="nav-links">
-          <li><a href="#features">Fonctionnalit&eacute;s</a></li>
-          <li><a href="#pricing">Komboxr Pro</a></li>
-          <li><a href="privacy.html">Confidentialit&eacute;</a></li>
-          <li><a href="terms.html">CGU</a></li>
-          <li><a href="support.html">Support</a></li>
-        </ul>
-        <div class="lang-switch" role="group" aria-label="S&eacute;lecteur de langue">
-          <a href="../index.html" hreflang="en" lang="en">EN</a>
-          <span class="is-active" aria-current="true">FR</span>
-        </div>
-      </nav>
+    <div class="container">
+      <div class="header-bar">
+        <a class="brand-link" href="index.html" aria-label="Accueil Komboxr">
+          <svg class="brand-wordmark" viewBox="0 0 272 32" role="img" aria-label="KOMBOXR">
+            <g>
+              <path fill="currentColor" d="M43.62,1.10L19.37,15.75L19.17,15.55L22.00,4.23L12.00,4.23L13.52,7.97L13.62,8.88L8.06,30.90L15.43,30.90L17.05,24.33L27.35,16.66L27.56,16.76L23.41,21.51L23.41,21.81L28.16,30.90L36.65,30.90L28.67,15.75L38.26,8.68L41.09,8.88Z"/>
+              <path fill="currentColor" d="M7.96,9.89L2.00,13.12L4.12,19.59L10.08,16.25Z"/>
+              <path class="mark-accent" d="M45.43,20.19L45.43,21.71L46.44,28.58L46.75,29.59L48.77,30.19L52.00,30.80L56.14,30.80L57.66,30.39L58.57,29.89L60.08,28.07L60.59,25.95L60.48,23.83L59.88,21.00L59.07,19.79L57.96,18.98L56.85,18.58L55.43,18.58L52.10,19.38L51.49,19.38L51.19,19.08L51.29,18.58L51.60,18.37L54.63,17.77L54.02,16.66L53.41,16.35L51.90,16.35L49.98,16.96L47.45,18.37Z"/>
+              <path class="mark-accent" d="M49.27,5.65L47.86,7.06L46.85,8.47L45.23,11.91L45.54,12.82L48.16,16.76L50.59,15.65L53.01,15.24L54.42,15.75L55.23,16.56L55.64,17.46L58.36,17.97L59.78,17.16L60.89,16.15L61.70,14.84L62.00,13.83L61.90,11.30L60.48,8.07L58.77,5.85L57.56,5.24L55.84,5.24L53.92,6.15L53.31,6.76L52.91,7.57L52.91,9.08L53.92,11.71L55.54,14.13L56.85,14.94L57.86,14.94L59.17,14.23L59.78,14.74L59.58,15.14L57.96,15.95L56.65,15.95L55.43,15.34L53.92,13.63L52.51,11.00L52.20,9.99L50.59,11.71L50.18,11.71L49.88,11.30L50.18,10.70L51.80,8.98L51.80,7.77L52.30,6.45L53.72,5.04L53.01,4.43L51.90,4.23L50.59,4.74Z"/>
+              <path class="mark-accent" d="M44.32,21.20L41.19,21.61L40.69,21.81L40.28,22.41L41.19,28.88L41.80,29.59L42.20,29.69L45.54,29.18Z"/>
+              <path class="mark-accent" d="M44.73,13.32L41.90,15.04L41.39,15.85L41.70,16.66L44.02,20.19L46.24,18.07L47.25,17.36Z"/>
+            </g>
+            <g transform="translate(72, 4)">
+              <path fill="currentColor" fill-rule="evenodd" d="M7.13,1.00L8.40,4.67L3.75,22.72L9.96,22.86L11.79,15.81L10.94,14.40L15.74,14.26L20.53,22.86L27.58,23.00L21.94,11.58L32.38,1.00L25.19,1.00L16.72,9.46L13.48,9.18L15.46,1.00Z"/>
+              <path fill="currentColor" fill-rule="evenodd" d="M35.90,2.69L34.21,5.09L30.69,19.33L31.53,21.45L33.22,22.58L35.34,23.00L47.75,23.00L50.43,22.44L52.40,21.17L54.24,18.49L57.34,6.36L57.48,4.38L56.78,2.55L55.65,1.56L53.96,1.00L39.43,1.00Z M37.46,5.94L50.15,5.94L50.85,6.50L48.46,16.94L47.75,17.78L38.44,18.06L37.46,17.36L39.57,7.77L37.60,6.50Z"/>
+              <path fill="currentColor" fill-rule="evenodd" d="M61.01,1.00L62.28,4.81L57.76,22.15L57.90,23.00L63.83,22.72L67.07,10.03L70.17,17.22L70.88,17.92L74.83,17.78L81.88,10.31L78.92,22.86L84.98,22.86L90.34,1.00L83.71,1.00L74.26,11.44L69.61,1.00Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M93.44,1.00L94.43,5.09L90.06,22.86L107.40,23.00L110.08,22.44L111.92,21.31L113.47,19.05L114.17,15.67L114.03,13.41L112.48,11.44L114.60,9.60L115.72,6.92L116.15,4.67L115.44,2.41L112.76,1.00Z M97.25,17.92L98.52,13.97L107.54,13.97L108.11,14.68L107.69,16.94L106.56,18.21L97.81,18.35Z M97.25,5.79L108.67,5.65L109.52,6.36L109.10,8.62L107.83,9.60L99.93,9.74L99.51,9.32L99.65,7.49Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M122.78,2.27L120.52,4.95L116.99,18.06L117.42,21.17L118.69,22.29L120.94,23.00L134.20,23.00L136.74,22.44L138.71,21.17L140.40,18.77L143.79,5.94L143.22,2.83L142.10,1.71L140.40,1.00L125.74,1.00Z M124.04,5.94L136.46,5.94L137.16,6.50L135.47,14.26L134.20,17.64L133.21,18.06L124.61,18.06L123.76,17.50L123.62,16.65L125.74,8.76L125.74,7.77L123.76,6.36Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M146.75,1.00L152.39,12.00L141.67,22.86L148.72,22.86L155.21,16.51L155.78,16.79L159.16,22.86L166.21,22.86L160.29,11.58L170.72,1.14L163.96,1.00L157.19,7.21L153.94,1.00Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M172.98,1.00L174.11,4.95L169.74,22.86L175.66,22.86L177.35,16.51L178.34,15.81L182.57,15.95L186.52,23.00L192.87,22.86L189.48,15.95L192.58,14.40L194.56,11.86L196.25,5.23L195.69,2.69L194.42,1.56L192.87,1.00Z M176.93,5.94L188.78,5.79L189.48,6.50L188.92,9.74L187.65,11.01L179.47,11.15L178.76,10.73L179.33,7.63Z"/>
+            </g>
+          </svg>
+        </a>
+
+        <nav class="nav-group" aria-label="Navigation principale">
+          <ul class="nav-links">
+            <li><a href="#features">Fonctionnalit&eacute;s</a></li>
+            <li><a href="#pricing">Komboxr Pro</a></li>
+            <li><a href="privacy.html">Confidentialit&eacute;</a></li>
+            <li><a href="terms.html">CGU</a></li>
+            <li><a href="support.html">Support</a></li>
+          </ul>
+
+          <div class="header-controls">
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Basculer entre le th&egrave;me clair et sombre" aria-pressed="false" title="Th&egrave;me clair / sombre">
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+            </button>
+
+            <div class="segmented-pill" role="group" aria-label="S&eacute;lecteur de langue">
+              <a href="../index.html" hreflang="en" lang="en">EN</a>
+              <span class="is-active" aria-current="true">FR</span>
+            </div>
+          </div>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -45,7 +80,7 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <span class="eyebrow eyebrow--crimson">100 % Hors-Ligne &bull; 0 Pub &bull; Boxe &bull; Kickboxing &bull; Muay Thai</span>
+          <span class="eyebrow eyebrow--crimson"><span class="eyebrow-dot" aria-hidden="true"></span>100 % Hors-Ligne &bull; 0 Pub &bull; Boxe &bull; Kickboxing &bull; Muay Thai</span>
           <h1>Le coach shadowboxing &amp; sac pilot&eacute; par la <span class="text-crimson">vraie biom&eacute;canique</span>.</h1>
           <p class="lead">
             Fini les g&eacute;n&eacute;rateurs al&eacute;atoires absurdes. Komboxr assemble en temps r&eacute;el des encha&icirc;nements coh&eacute;rents autour de ta garde, tes transferts de poids, ta distance et ta discipline &mdash; avec coach visuel 3D et signaux voix ou sifflet, m&ecirc;me en sous-sol sans r&eacute;seau.
@@ -53,24 +88,24 @@
 
           <div class="btn-row">
             <a class="btn btn--primary" href="{{PLAY_STORE_URL}}" rel="noopener">T&eacute;l&eacute;charger sur Google Play</a>
-            <span class="btn btn--secondary" aria-label="Version iOS bient&ocirc;t disponible">Bient&ocirc;t sur iOS</span>
-            <a class="btn btn--ghost" href="#pricing">Comparer Gratuit vs Pro</a>
+            <span class="btn btn--tonal" aria-label="Version iOS bient&ocirc;t disponible">Bient&ocirc;t sur iOS</span>
+            <a class="btn btn--outlined" href="#pricing">Comparer Gratuit vs Pro</a>
           </div>
 
           <div class="hero-stats" aria-label="Chiffres cl&eacute;s du moteur">
-            <div class="stat-item">
+            <div class="stat-card">
               <span class="stat-value">73</span>
               <span class="stat-label">Techniques de combat</span>
             </div>
-            <div class="stat-item">
-              <span class="stat-value">15</span>
+            <div class="stat-card">
+              <span class="stat-value stat-value--accent">15</span>
               <span class="stat-label">Focus tactiques</span>
             </div>
-            <div class="stat-item">
+            <div class="stat-card">
               <span class="stat-value">14</span>
               <span class="stat-label">Langues int&eacute;gr&eacute;es</span>
             </div>
-            <div class="stat-item">
+            <div class="stat-card">
               <span class="stat-value">0</span>
               <span class="stat-label">Pub ni traceur</span>
             </div>
@@ -79,29 +114,37 @@
 
         <div class="phone-stage">
           <!-- SCREENSHOT DROP-IN SLOT :
-               Pour remplacer cet aper&ccedil;u CSS par une vraie capture d'&eacute;cran, remplacez .phone-frame par :
-               <img src="../assets/screenshots/workout.png" alt="S&eacute;ance active Komboxr avec coach visuel 3D" width="340" height="736" style="border-radius: 28px; border: 1px solid #3a3a42;">
+               Pour remplacer cet aper&ccedil;u interactif M3 Expressive par une vraie capture, remplacez .phone-frame par :
+               <img src="../assets/screenshots/workout.png" alt="S&eacute;ance active Komboxr avec coach visuel 3D" width="340" height="736" style="border-radius: 28px; border: 1px solid var(--md-outline-variant);">
           -->
-          <div class="phone-frame" aria-label="Aper&ccedil;u d'un round actif dans Komboxr">
-            <div class="phone-screen">
-              <div class="phone-topbar">
-                <span>MUAY THAI &bull; PRO</span>
-                <span class="pill-live">ROUND 2 / 5</span>
+          <div class="phone-frame" aria-label="Aper&ccedil;u interactif Material 3 Expressive d&rsquo;un round actif dans Komboxr">
+            <div class="phone-screen" data-phone-screen data-phase="work">
+              <div class="phase-segments" role="group" aria-label="Pr&eacute;visualiser une phase de s&eacute;ance">
+                <button class="phase-btn" type="button" data-phase-btn="work" aria-pressed="true">Round</button>
+                <button class="phase-btn" type="button" data-phase-btn="rest" aria-pressed="false">Repos</button>
+                <button class="phase-btn" type="button" data-phase-btn="finish" aria-pressed="false">30s</button>
               </div>
 
-              <div class="phone-timer">
-                <strong>02:14</strong>
-                <span>Round actif &bull; Garde Orthodoxe</span>
-              </div>
-
-              <div class="phone-avatar-stage">
-                <img src="../assets/icon-192.png" alt="Ic&ocirc;ne Coach visuel 3D Komboxr" width="56" height="56">
-                <div class="phone-avatar-caption">Coach Visuel 3D &bull; Synchro Voix / Sifflet</div>
+              <div class="wavy-ring-wrap">
+                <svg class="wavy-ring-svg" viewBox="0 0 180 180" aria-hidden="true">
+                  <circle class="wavy-track" cx="90" cy="90" r="74"/>
+                  <path class="wavy-arc wavy-arc--work" d="M90.00,16.00 L92.39,16.06 L94.77,16.25 L97.15,16.52 L99.51,16.84 L101.87,17.19 L104.23,17.53 L106.60,17.88 L108.97,18.25 L111.34,18.71 L113.68,19.29 L115.97,20.05 L118.18,21.01 L120.30,22.17 L122.33,23.48 L124.29,24.89 L126.21,26.32 L128.14,27.70 L130.12,28.99 L132.18,30.16 L134.31,31.25 L136.50,32.32 L138.69,33.45 L140.79,34.73 L142.73,36.22 L144.44,37.95 L145.88,39.93 L147.07,42.09 L148.06,44.37 L148.97,46.67 L149.89,48.91 L150.94,51.02 L152.21,52.98 L153.70,54.83 L155.39,56.61 L157.17,58.39 L158.88,60.27 L160.38,62.28 L161.53,64.47 L162.24,66.82 L162.49,69.29 L162.37,71.83 L162.01,74.38 L161.59,76.87 L161.31,79.29 L161.31,81.64 L161.68,83.94 L162.40,86.23 L163.36,88.55 L164.40,90.93 L165.30,93.38 L165.86,95.87 L165.93,98.35 L165.44,100.77 L164.43,103.09 L163.03,105.29 L161.42,107.38 L159.84,109.41 L158.48,111.44 L157.49,113.55 L156.91,115.80 L156.68,118.22 L156.66,120.79 L156.66,123.44 L156.46,126.07 L155.88,128.56 L154.81,130.81 L153.24,132.73 L151.22,134.31 L148.92,135.62 L146.52,136.76 L144.20,137.87 L142.12,139.12 L140.36,140.63 L138.90,142.45 L137.69,144.58 L136.58,146.92 L135.41,149.31 L134.06,151.56 L132.41,153.50 L130.43,154.98 L128.14,155.96 L125.62,156.48 L122.99,156.66 L120.36,156.68 L117.83,156.75 L115.44,157.06 L113.22,157.73 L111.13,158.78 L109.09,160.16 L107.05,161.71 L104.93,163.24 L102.70,164.53 L100.35,165.42 L97.92,165.80 L95.44,165.66 L92.97,165.08 L90.53,164.21 L88.16,163.25 L85.84,162.39 L83.54,161.78 L81.23,161.49 L78.87,161.51 L76.44,161.76 L73.95,162.09 L71.43,162.33 L68.92,162.32 L66.48,161.94 L64.17,161.14 L62.01,159.97 L59.99,158.50 L58.10,156.86 L56.27,155.19 L54.43,153.61 L52.53,152.20 L50.53,150.98 L48.41,149.91 L46.21,148.92 L43.98,147.91 L41.80,146.79 L39.74,145.49 L37.85,143.96 L36.16,142.22 L34.68,140.29 L33.36,138.24 L32.14,136.14 L30.97,134.03 L29.77,131.97 L28.52,129.95 L27.21,127.98 L25.86,126.01 L24.53,124.03 L23.26,121.99 L22.10,119.89 L21.08,117.72 L20.22,115.48 L19.49,113.19 L18.87,110.87 L18.31,108.54 L17.80,106.21 L17.31,103.87"/>
+                  <circle class="wavy-arc wavy-arc--rest" cx="90" cy="90" r="74" stroke-dasharray="210 465" transform="rotate(-90 90 90)"/>
+                  <path class="wavy-arc wavy-arc--finish" d="M90.00,16.00 L92.56,16.08 L95.10,16.29 L97.64,16.61 L100.16,16.97 L102.68,17.33 L105.21,17.68 L107.76,18.04 L110.30,18.45 L112.83,18.99 L115.30,19.72 L117.69,20.70 L119.97,21.92 L122.13,23.35 L124.21,24.90 L126.24,26.47 L128.28,27.97 L130.41,29.32 L132.64,30.53 L134.99,31.63 L137.39,32.72 L139.75,33.92 L141.97,35.35 L143.93,37.08 L145.56,39.12 L146.86,41.44 L147.88,43.93 L148.76,46.46 L149.65,48.91 L150.73,51.19 L152.09,53.28 L153.78,55.20 L155.72,57.03 L157.75,58.89 L159.67,60.89 L161.23,63.08 L162.28,65.51 L162.73,68.13 L162.62,70.87 L162.12,73.64 L161.48,76.36 L160.99,78.99 L160.86,81.50 L161.25,83.94 L162.14,86.37 L163.38,88.85 L164.72,91.41 L165.84,94.05 L166.45,96.74 L166.35,99.40 L165.48,101.95 L163.96,104.35 L162.04,106.58 L160.04,108.69 L158.28,110.77 L157.02,112.95 L156.37,115.32 L156.27,117.94 L156.52,120.80 L156.83,123.79 L156.84,126.75 L156.30,129.49 L155.04,131.85 L153.06,133.73 L150.52,135.14 L147.67,136.20 L144.82,137.12 L142.26,138.16 L140.17,139.55 L138.60,141.43 L137.45,143.82 L136.53,146.60 L135.58,149.53 L134.36,152.28 L132.69,154.55 L130.51,156.11 L127.88,156.90 L124.93,156.99 L121.87,156.64 L118.88,156.18 L116.12,155.98 L113.64,156.32 L111.42,157.37 L109.36,159.06 L107.33,161.20 L105.21,163.44 L102.91,165.38 L100.42,166.68 L97.78,167.12 L95.06,166.66 L92.37,165.47 L89.77,163.85 L87.28,162.19 L84.87,160.86 L82.48,160.14 L80.02,160.13 L77.42,160.74 L74.68,161.72 L71.81,162.72 L68.93,163.38 L66.16,163.39 L63.60,162.60 L61.36,161.04 L59.42,158.88 L57.72,156.41 L56.13,153.97 L54.47,151.85 L52.57,150.22 L50.36,149.13 L47.80,148.47 L44.99,148.03 L42.10,147.53 L39.35,146.73 L36.95,145.44 L35.03,143.61 L33.64,141.28 L32.71,138.62 L32.08,135.81 L31.50,133.07 L30.76,130.53 L29.66,128.29 L28.15,126.32 L26.26,124.52 L24.14,122.78 L22.02,120.95 L20.14,118.94 L18.70,116.69 L17.81,114.21 L17.47,111.57 L17.57,108.84 L17.90,106.12 L18.26,103.45 L18.43,100.87 L18.30,98.37 L17.84,95.91 L17.12,93.44 L16.29,90.93 L15.54,88.36 L15.05,85.76 L14.93,83.14 L15.24,80.56 L15.93,78.03 L16.91,75.58 L18.02,73.20 L19.13,70.85 L20.13,68.51 L20.99,66.13 L21.71,63.70 L22.37,61.24 L23.06,58.76 L23.87,56.31 L24.87,53.93 L26.08,51.65 L27.49,49.50 L29.05,47.45 L30.71,45.48 L32.41,43.56 L34.12,41.66 L35.83,39.77 L37.56,37.89 L39.34,36.06"/>
+                </svg>
+                <div class="wavy-center">
+                  <span class="wavy-phase-tag" data-phase-tag>ROUND ACTIF</span>
+                  <strong class="wavy-digits" data-phase-time>02:14</strong>
+                  <span class="wavy-round">ROUND 2 / 5</span>
+                </div>
               </div>
 
               <div class="phone-combo">
-                <div class="phone-combo-label">Focus : Prise d&rsquo;angle + Travail au corps</div>
-                <ol class="combo-steps">
+                <div class="phone-combo-head">
+                  <span class="phone-combo-label" data-combo-label>Focus : Prise d&rsquo;angle + Travail au corps</span>
+                  <span class="phone-stance-pill">Orthodoxe</span>
+                </div>
+                <ol class="combo-steps" data-combo-steps>
                   <li>Jab</li>
                   <li class="is-focus">Esquive ext.</li>
                   <li class="is-focus">Crochet avant (corps)</li>
@@ -110,9 +153,12 @@
                 </ol>
               </div>
 
-              <div class="phone-meta">
-                <span>Sifflet progressif</span>
-                <span>100 % sur l&rsquo;appareil</span>
+              <div class="phone-dock">
+                <span class="phone-dock-brand">
+                  <img src="../assets/icon-192.png" alt="Ic&ocirc;ne Komboxr" width="28" height="28">
+                  Coach Visuel 3D
+                </span>
+                <span class="phone-dock-tag">Sifflet progressif</span>
               </div>
             </div>
           </div>
@@ -130,58 +176,50 @@
           </p>
         </div>
 
-        <div class="card-grid">
-          <article class="card">
-            <div class="card-icon card-icon--crimson">01</div>
+        <div class="bento-grid">
+          <article class="bento-card bento-card--wide bento-card--tonal-crimson">
+            <div class="m3-badge m3-badge--crimson">01</div>
             <h3>Biom&eacute;canique D&eacute;terministe</h3>
             <p>
-              Suit la parit&eacute; Orthodoxe / Fausse garde (y compris les changements de garde et diamond steps), les distances, les changements de niveau t&ecirc;te/corps et les reprises d&rsquo;appuis &mdash; z&eacute;ro combo absurde.
+              Suit la parit&eacute; Orthodoxe / Fausse garde (y compris les changements de garde et diamond steps), les transitions de distance, les changements de niveau t&ecirc;te/corps et les reprises d&rsquo;appuis &mdash; z&eacute;ro combo absurde sur 73 techniques.
             </p>
           </article>
 
-          <article class="card">
-            <div class="card-icon">02</div>
+          <article class="bento-card bento-card--medium">
+            <div class="m3-badge m3-badge--teal">02</div>
             <h3>15 Focus Tactiques + Dual-Focus</h3>
             <p>
               Travaille un axe pr&eacute;cis &mdash; Travail au corps, Prise d&rsquo;angle, Esquive &amp; Remise, Feintes, Kicks avant/arri&egrave;re, Blocages hauts, D&eacute;fense kicks, Clinch, Corps &agrave; corps &mdash; ou combine deux focus compatibles.
             </p>
           </article>
 
-          <article class="card">
-            <div class="card-icon">03</div>
+          <article class="bento-card">
+            <div class="m3-badge m3-badge--warning">03</div>
             <h3>14 Exclusions Chirurgicales</h3>
             <p>
-              Une g&ecirc;ne au genou, &agrave; la hanche ou &agrave; l&rsquo;&eacute;paule, ou un r&egrave;glement de comp&eacute;tition pr&eacute;cis ? Exclus les coups retourn&eacute;s, coudes, clinch, high kicks ou esquives en un tap.
+              Une g&ecirc;ne au genou, &agrave; la hanche ou &agrave; l&rsquo;&eacute;paule, ou un r&egrave;glement de comp&eacute;tition pr&eacute;cis ? Exclus les coups retourn&eacute;s, coudes, clinch, high kicks ou esquives en un tap &mdash; gratuitement.
             </p>
           </article>
 
-          <article class="card">
-            <div class="card-icon card-icon--crimson">04</div>
+          <article class="bento-card">
+            <div class="m3-badge m3-badge--arch">04</div>
             <h3>Coach Visuel 3D &amp; Audio Mains Libres</h3>
             <p>
               Visualise chaque encha&icirc;nement en 3D synchronis&eacute; &agrave; la synth&egrave;se vocale native hors-ligne (TTS) ou au sifflet SoundPool en cadence Fixe, Al&eacute;atoire ou Progressive.
             </p>
           </article>
 
-          <article class="card">
-            <div class="card-icon">05</div>
-            <h3>100 % Hors-Ligne &amp; Vie Priv&eacute;e</h3>
+          <article class="bento-card bento-card--tonal-teal">
+            <div class="m3-badge m3-badge--pill">100%</div>
+            <h3>Hors-Ligne, Priv&eacute; &amp; Health Connect</h3>
             <p>
-              Pens&eacute; pour les salles en sous-sol sans Wi-Fi ni 4G. Aucun compte obligatoire, aucune publicit&eacute;, aucun pistage comportemental et aucune donn&eacute;e d&rsquo;entra&icirc;nement envoy&eacute;e sur serveur.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon">06</div>
-            <h3>Synchro Health Connect Optionnelle</h3>
-            <p>
-              Enregistre automatiquement tes s&eacute;ances termin&eacute;es dans Android Health Connect (avec ton autorisation explicite) tout en gardant 100 % de tes donn&eacute;es strictement sur ton t&eacute;l&eacute;phone.
+              Pens&eacute; pour les salles en sous-sol sans r&eacute;seau. Z&eacute;ro pub, aucun compte, presets sauvegard&eacute;s illimit&eacute;s gratuits et synchro optionnelle 100 % locale avec Android Health Connect.
             </p>
           </article>
         </div>
 
-        <div style="margin-top: 2.25rem;">
-          <h3>14 Langues Int&eacute;gr&eacute;es (Interface, Terminologie Combat &amp; Voix TTS)</h3>
+        <div class="lang-band">
+          <h3>14 Langues Int&eacute;gr&eacute;es (Interface, Terminologie Combat &amp; Voix TTS Hors-Ligne)</h3>
           <ul class="lang-pills">
             <li>English</li>
             <li>Fran&ccedil;ais</li>
@@ -214,9 +252,9 @@
 
         <div class="pricing-grid">
           <article class="plan-card">
-            <span class="plan-badge plan-badge--subtle">Flexible</span>
+            <span class="plan-badge plan-badge--tonal">Flexible</span>
             <h3>Mensuel</h3>
-            <p class="plan-price">4,99 &euro; <span>/ mois</span></p>
+            <p class="plan-price tabular">4,99 &euro; <span>/ mois</span></p>
             <p class="plan-sub">Sans engagement &bull; Pr&eacute;pa combat courte</p>
             <ul class="plan-list">
               <li>15 Focus Tactiques d&eacute;bloqu&eacute;s</li>
@@ -230,7 +268,7 @@
           <article class="plan-card plan-card--featured">
             <span class="plan-badge">Meilleure offre &bull; -50 %</span>
             <h3>Annuel</h3>
-            <p class="plan-price">29,99 &euro; <span>/ an</span></p>
+            <p class="plan-price tabular">29,99 &euro; <span>/ an</span></p>
             <p class="plan-sub">Essai gratuit 7 jours inclus (~2,50 &euro;/mois)</p>
             <ul class="plan-list">
               <li>7 jours gratuits pour les nouveaux abonn&eacute;s &eacute;ligibles</li>
@@ -299,14 +337,16 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>&copy; 2026 {{PUBLISHER_NAME}} &mdash; Komboxr. Tous droits r&eacute;serv&eacute;s.</div>
-      <ul class="footer-links">
-        <li><a href="privacy.html">Politique de confidentialit&eacute;</a></li>
-        <li><a href="terms.html">CGU &amp; Abonnements</a></li>
-        <li><a href="support.html">Support &amp; FAQ</a></li>
-        <li><a href="../index.html" hreflang="en" lang="en">English</a></li>
-      </ul>
+    <div class="container">
+      <div class="footer-card">
+        <div>&copy; 2026 {{PUBLISHER_NAME}} &mdash; Komboxr. Tous droits r&eacute;serv&eacute;s.</div>
+        <ul class="footer-links">
+          <li><a href="privacy.html">Politique de confidentialit&eacute;</a></li>
+          <li><a href="terms.html">CGU &amp; Abonnements</a></li>
+          <li><a href="support.html">Support &amp; FAQ</a></li>
+          <li><a href="../index.html" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </div>
     </div>
   </footer>
 </body>

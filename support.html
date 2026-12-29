@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support &amp; FAQ — Komboxr</title>
-  <meta name="description" content="Komboxr Support &amp; FAQ: restore purchases, cancel subscriptions, offline Pro grace period, TTS voice setup across 14 languages, Health Connect, and complete data deletion.">
+  <meta name="description" content="Komboxr Support &amp; FAQ: restore subscriptions, cancel subscriptions, offline Pro grace period, TTS voice setup across 14 languages, Health Connect, and complete data deletion.">
   <meta name="theme-color" content="#111113">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
@@ -12,38 +12,73 @@
   <link rel="alternate" hreflang="fr" href="fr/support.html">
   <link rel="alternate" hreflang="x-default" href="support.html">
   <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-link" href="index.html" aria-label="Komboxr Home">
-        <img src="assets/komboxr-logo.svg" alt="KOMBOXR" width="221" height="26">
-      </a>
-      <nav class="nav-group" aria-label="Primary navigation">
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="terms.html">Terms</a></li>
-          <li><a href="support.html" aria-current="page">Support</a></li>
-        </ul>
-        <div class="lang-switch" role="group" aria-label="Language selector">
-          <span class="is-active" aria-current="true">EN</span>
-          <a href="fr/support.html" hreflang="fr" lang="fr">FR</a>
-        </div>
-      </nav>
+    <div class="container">
+      <div class="header-bar">
+        <a class="brand-link" href="index.html" aria-label="Komboxr Home">
+          <svg class="brand-wordmark" viewBox="0 0 272 32" role="img" aria-label="KOMBOXR">
+            <g>
+              <path fill="currentColor" d="M43.62,1.10L19.37,15.75L19.17,15.55L22.00,4.23L12.00,4.23L13.52,7.97L13.62,8.88L8.06,30.90L15.43,30.90L17.05,24.33L27.35,16.66L27.56,16.76L23.41,21.51L23.41,21.81L28.16,30.90L36.65,30.90L28.67,15.75L38.26,8.68L41.09,8.88Z"/>
+              <path fill="currentColor" d="M7.96,9.89L2.00,13.12L4.12,19.59L10.08,16.25Z"/>
+              <path class="mark-accent" d="M45.43,20.19L45.43,21.71L46.44,28.58L46.75,29.59L48.77,30.19L52.00,30.80L56.14,30.80L57.66,30.39L58.57,29.89L60.08,28.07L60.59,25.95L60.48,23.83L59.88,21.00L59.07,19.79L57.96,18.98L56.85,18.58L55.43,18.58L52.10,19.38L51.49,19.38L51.19,19.08L51.29,18.58L51.60,18.37L54.63,17.77L54.02,16.66L53.41,16.35L51.90,16.35L49.98,16.96L47.45,18.37Z"/>
+              <path class="mark-accent" d="M49.27,5.65L47.86,7.06L46.85,8.47L45.23,11.91L45.54,12.82L48.16,16.76L50.59,15.65L53.01,15.24L54.42,15.75L55.23,16.56L55.64,17.46L58.36,17.97L59.78,17.16L60.89,16.15L61.70,14.84L62.00,13.83L61.90,11.30L60.48,8.07L58.77,5.85L57.56,5.24L55.84,5.24L53.92,6.15L53.31,6.76L52.91,7.57L52.91,9.08L53.92,11.71L55.54,14.13L56.85,14.94L57.86,14.94L59.17,14.23L59.78,14.74L59.58,15.14L57.96,15.95L56.65,15.95L55.43,15.34L53.92,13.63L52.51,11.00L52.20,9.99L50.59,11.71L50.18,11.71L49.88,11.30L50.18,10.70L51.80,8.98L51.80,7.77L52.30,6.45L53.72,5.04L53.01,4.43L51.90,4.23L50.59,4.74Z"/>
+              <path class="mark-accent" d="M44.32,21.20L41.19,21.61L40.69,21.81L40.28,22.41L41.19,28.88L41.80,29.59L42.20,29.69L45.54,29.18Z"/>
+              <path class="mark-accent" d="M44.73,13.32L41.90,15.04L41.39,15.85L41.70,16.66L44.02,20.19L46.24,18.07L47.25,17.36Z"/>
+            </g>
+            <g transform="translate(72, 4)">
+              <path fill="currentColor" fill-rule="evenodd" d="M7.13,1.00L8.40,4.67L3.75,22.72L9.96,22.86L11.79,15.81L10.94,14.40L15.74,14.26L20.53,22.86L27.58,23.00L21.94,11.58L32.38,1.00L25.19,1.00L16.72,9.46L13.48,9.18L15.46,1.00Z"/>
+              <path fill="currentColor" fill-rule="evenodd" d="M35.90,2.69L34.21,5.09L30.69,19.33L31.53,21.45L33.22,22.58L35.34,23.00L47.75,23.00L50.43,22.44L52.40,21.17L54.24,18.49L57.34,6.36L57.48,4.38L56.78,2.55L55.65,1.56L53.96,1.00L39.43,1.00Z M37.46,5.94L50.15,5.94L50.85,6.50L48.46,16.94L47.75,17.78L38.44,18.06L37.46,17.36L39.57,7.77L37.60,6.50Z"/>
+              <path fill="currentColor" fill-rule="evenodd" d="M61.01,1.00L62.28,4.81L57.76,22.15L57.90,23.00L63.83,22.72L67.07,10.03L70.17,17.22L70.88,17.92L74.83,17.78L81.88,10.31L78.92,22.86L84.98,22.86L90.34,1.00L83.71,1.00L74.26,11.44L69.61,1.00Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M93.44,1.00L94.43,5.09L90.06,22.86L107.40,23.00L110.08,22.44L111.92,21.31L113.47,19.05L114.17,15.67L114.03,13.41L112.48,11.44L114.60,9.60L115.72,6.92L116.15,4.67L115.44,2.41L112.76,1.00Z M97.25,17.92L98.52,13.97L107.54,13.97L108.11,14.68L107.69,16.94L106.56,18.21L97.81,18.35Z M97.25,5.79L108.67,5.65L109.52,6.36L109.10,8.62L107.83,9.60L99.93,9.74L99.51,9.32L99.65,7.49Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M122.78,2.27L120.52,4.95L116.99,18.06L117.42,21.17L118.69,22.29L120.94,23.00L134.20,23.00L136.74,22.44L138.71,21.17L140.40,18.77L143.79,5.94L143.22,2.83L142.10,1.71L140.40,1.00L125.74,1.00Z M124.04,5.94L136.46,5.94L137.16,6.50L135.47,14.26L134.20,17.64L133.21,18.06L124.61,18.06L123.76,17.50L123.62,16.65L125.74,8.76L125.74,7.77L123.76,6.36Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M146.75,1.00L152.39,12.00L141.67,22.86L148.72,22.86L155.21,16.51L155.78,16.79L159.16,22.86L166.21,22.86L160.29,11.58L170.72,1.14L163.96,1.00L157.19,7.21L153.94,1.00Z"/>
+              <path class="mark-accent" fill-rule="evenodd" d="M172.98,1.00L174.11,4.95L169.74,22.86L175.66,22.86L177.35,16.51L178.34,15.81L182.57,15.95L186.52,23.00L192.87,22.86L189.48,15.95L192.58,14.40L194.56,11.86L196.25,5.23L195.69,2.69L194.42,1.56L192.87,1.00Z M176.93,5.94L188.78,5.79L189.48,6.50L188.92,9.74L187.65,11.01L179.47,11.15L178.76,10.73L179.33,7.63Z"/>
+            </g>
+          </svg>
+        </a>
+
+        <nav class="nav-group" aria-label="Primary navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="support.html" aria-current="page">Support</a></li>
+          </ul>
+          <div class="header-controls">
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch Light or Dark theme" aria-pressed="false" title="Toggle Light / Dark theme">
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+            </button>
+            <div class="segmented-pill" role="group" aria-label="Language selector">
+              <span class="is-active" aria-current="true">EN</span>
+              <a href="fr/support.html" hreflang="fr" lang="fr">FR</a>
+            </div>
+          </div>
+        </nav>
+      </div>
     </div>
   </header>
 
   <main id="main">
     <section class="page-hero">
       <div class="container--prose">
-        <span class="eyebrow">Help Center &amp; Data Deletion</span>
-        <h1>Support &amp; FAQ</h1>
-        <p class="lead">
-          Need help with Komboxr Pro, voice callouts, Health Connect, or a bug report? Check the quick answers below or reach out directly.
-        </p>
+        <div class="page-hero-card">
+          <span class="eyebrow">Help Center &amp; Data Deletion</span>
+          <h1>Support &amp; FAQ</h1>
+          <p class="lead">
+            Need help with Komboxr Pro, voice callouts, Health Connect, or a bug report? Check the quick answers below or reach out directly.
+          </p>
+        </div>
       </div>
     </section>
 
@@ -132,14 +167,16 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>&copy; 2026 {{PUBLISHER_NAME}} &mdash; Komboxr.</div>
-      <ul class="footer-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="privacy.html">Privacy Policy</a></li>
-        <li><a href="terms.html">Terms &amp; Subscriptions</a></li>
-        <li><a href="fr/support.html" hreflang="fr" lang="fr">Version fran&ccedil;aise</a></li>
-      </ul>
+    <div class="container">
+      <div class="footer-card">
+        <div>&copy; 2026 {{PUBLISHER_NAME}} &mdash; Komboxr.</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Subscriptions</a></li>
+          <li><a href="fr/support.html" hreflang="fr" lang="fr">Version fran&ccedil;aise</a></li>
+        </ul>
+      </div>
     </div>
   </footer>
 </body>
