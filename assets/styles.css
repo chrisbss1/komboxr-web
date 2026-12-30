@@ -557,9 +557,10 @@ h3 {
 .stat-value {
   display: block;
   font-family: var(--font-display);
-  font-size: 1.65rem;
+  font-size: clamp(1.3rem, 2.05vw, 1.65rem);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
   line-height: 1.05;
   color: var(--md-on-surface);
 }
@@ -924,6 +925,55 @@ h3 {
   margin: 0;
   color: var(--md-on-surface-variant);
   font-size: 0.95rem;
+}
+
+/* Discipline Combinatorial Pills inside Feature Card 01 */
+.discipline-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0.45rem 0 0;
+  padding: 0;
+}
+
+.discipline-metric {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.34rem 0.78rem;
+  border-radius: var(--shape-md);
+  background: rgba(17, 17, 19, 0.58);
+  border: 1px solid var(--md-outline-variant);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--md-on-surface);
+  transition:
+    border-radius 300ms var(--spring-fast),
+    border-color 180ms var(--ease-effects),
+    background-color 180ms var(--ease-effects);
+}
+
+.discipline-metric:hover {
+  border-radius: var(--shape-pill);
+  border-color: var(--md-primary);
+  background: rgba(24, 24, 27, 0.85);
+}
+
+.discipline-metric-count {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--md-on-primary-container);
+  white-space: nowrap;
+}
+
+.bento-card p.metric-footnote {
+  margin-top: 0.2rem;
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: var(--md-on-surface-variant);
+  opacity: 0.82;
 }
 
 /* Signature M3 Expressive Organic Shape Badges */
